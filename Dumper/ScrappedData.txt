@@ -1,0 +1,996 @@
+Firstname;Lastname;Position;Gender;Location;Profile
+Rajiya;S.;Change Management support | oneSAP Digitalization project at Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/rajiya-sultana
+Syeda Qurat ul ain;Akbar;Product Application Engineer at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/syeda-qurat-ul-ain-akbar-8bb1a8b8
+Tarek;Khamassi;Regional Product Marketing Manager at Infineon;N/A;Germany;https://www.linkedin.com/in/tarek-khamassi-aa5165128
+Nationa;Berisha;Global Support Specialist;N/A;Germany;https://www.linkedin.com/in/nationa-berisha-050026201
+Khanh;Nguyen;SW Developer bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/khanhnguyen2603
+Regina;Heimlinger;Staff Specialist Project Office / Executive Assistant Frontend Board bei Infineon Technologies;N/A;Putzbrunn;https://www.linkedin.com/in/regina-heimlinger-a4472b1ab
+Julian;Lux;SCM IGP/Trainee @ Infineon Technologies AG;N/A;Germany;https://www.linkedin.com/in/lux-julian
+Lukas;Brand;Dualer Student bei Infineon Technologies AG;N/A;Erbes-Büdesheim;https://www.linkedin.com/in/lukas-brand-5a0b75287
+Hamid Ali;Khan;Digital Concept and Design Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/hamid-ali-khan-452a2a153
+Ashwin;Lakshminarayana;Senior Application Engineer Consumer Sensors at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/ashwin-lakshminarayana-a27b4a159
+Atif;Mehmood;Senior Staff Application Engineer at Infinoen Technologies;N/A;Neubiberg;https://www.linkedin.com/in/atif-mehmood-tum
+Thomas;Feldmann;Staff Specialst Export Control bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/thomas-feldmann-2b1996156
+Juergen;Helmschmidt;Principal Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/j%C3%BCrgen-helmschmidt-3932852
+zain;tahir;MEMS Automotive Sensors;N/A;Munich;https://www.linkedin.com/in/zain-tahir-672742168
+Christopher;Lietmeyer;Senior Product Engineer bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/christopher-lietmeyer-83773814a
+Andre;Wachter;Development Engineer Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/andre-wachter-4aa06a182
+Michael Bracht ne;Spaehn;Head of SW AE @ Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/m-bracht
+Azharuddin;Kazi;Senior Product Application Engineer for Automotive Semiconductors at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/azharuddin-kazi
+Muhammad Jamal;Tariq;Product Engineer Automotive Microcontrollers at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/muhammad-jamal-tariq-84592267
+Moritz;Lettl;student of mechanical engineering;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/moritz-lettl-793499160
+Veit;Hellwig;Electrical Engineering Student at Hochschule Muenchen;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/veit-hellwig
+Stefan;Huell;Embedded Software | Motor Control (also FOC) | MATLAB/Simulink;N/A;Munich;https://www.linkedin.com/in/stefan-h%C3%BCll-3271681a1
+Maximilian Wolfgang;Feil;PhD Candidate at Infineon Technologies/Institute for Microelectronics at TU Wien;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/maximilian-wolfgang-feil-33a7b9187
+Luca;Riavez;Student at Munich University of Applied Sciences;N/A;Munich;https://www.linkedin.com/in/luca-riavez-961a77206
+Jiangwei;Hao;Product Application Engineer;N/A;Munich;https://www.linkedin.com/in/jiangwei-hao-93972b253
+Cordula;Reins;Quality Academy bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/cordula-reins-27866a52
+Jens;Repp;Principal System Engineer Trapped Ion Quantum Computing bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/jens-repp-812268136
+Mathias Diego Marquina;Sandoval;Electrical and Electronic Engineer;N/A;Munich;https://www.linkedin.com/in/mathiasmarquina
+Maksym;Maystrenko;Senior Staff Software Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/maksym-maystrenko-097862170
+Sher Azam;Khan;Senior DfT Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/sher-azam-khan-498936120
+Christian;Schubert;Senior Staff Engineer Technology Development;N/A;Bavaria, Germany;https://www.linkedin.com/in/christian-schubert-57b77b150
+Meltem;Aygueler;Senior Quality Engineer Automotive at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/meltem-ayg%C3%BCler-5a8073192
+Rabia;HAMURCU;MS Communication and Electronics Engineering at TUM;N/A;Munich;https://www.linkedin.com/in/rabiahamurcu
+Burcu;Canakiymaz;Product Application Engineer @Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/burcu-canakiymaz-51aa35213
+Bingbing;Zhang;Senior Engineer;N/A;Unterhaching;https://www.linkedin.com/in/%E5%85%B5%E5%85%B5-%E5%BC%A0-0461b294
+Federico;M.;Analog Design Engineer;N/A;Munich;https://www.linkedin.com/in/federico-m-432bb2141
+Michael-Maximilian;Lemberger;Quality Engineering at Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/dr-michael-maximilian-lemberger-440b43106
+Remi;RENARD;Senior Engineer at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/r%C3%A9mi-renard-041b6ab7
+Anastasia;Galivets;Global Sample Management at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/anastasia-galivets-628375127
+Nina;Parkalian;Concept & system development at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/nina-parkalian-621467b7
+Tuncay;Erdol;Principal Engineer for EM Simulation at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/tuncay-erdol-69bb01b
+Fadi ZAKI;PhD;Senior Staff Modeling Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/fadi-zaki-phd-878436147
+Alexander;Valet;Senior Analyst Strategy & Customer Experience @ Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/alexander-valet
+Marius;Brinsa;Maintenance Manager bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/marius-brinsa-97130aa6
+Anne-Sophie;BOMBENGER;Master Degree in Management - Strategic Purchasing Supply Chain and Negotiation Grenoble Ecole de Management;N/A;Bavaria, Germany;https://www.linkedin.com/in/annesophiebombenger
+Hamed Kamrani;Ph.D.;Quality Manager at Infineon Technologies - Automotive Semiconductors;N/A;Munich;https://www.linkedin.com/in/hamed-kamrani-ph-d-8842a09a
+Simon;Mendisch;Technology Development - Magnetoresistive Sensors;N/A;Bavaria, Germany;https://www.linkedin.com/in/simon-mendisch
+Thomas;Ramcke;Senior Manager Thermal Simulation bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/thomas-ramcke-170984112
+Ramy;Hanna;Analog Design and Verification Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/ramy-hanna-46833aa7
+Hugo;Dabet;EMEA System Application Engineer - Chassis & ADAS at Infineon;N/A;Bavaria, Germany;https://www.linkedin.com/in/hugo-dabet
+Dai Rong;Wu;Staff engineer;N/A;Munich;https://www.linkedin.com/in/dai-rong-wu
+Erdem Cagri;Utku;Business Analytics @ Infineon || MSc @ TUM;N/A;Munich;https://www.linkedin.com/in/erdem-%C3%A7a%C4%9Fr%C4%B1-utku-64b5bb17a
+Philipp;Baessler;Product Engineer at Infineon Technologies AG;N/A;Regensburg;https://www.linkedin.com/in/philipp-baessler
+Maximilian;Groebner;Senior Engineer FPGA Prototyping at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/maximilian-gr%C3%B6bner-026551214
+Joana;Gjoni;Software Developer;N/A;Munich;https://www.linkedin.com/in/joana-gjoni-b23b13146
+Mohammed;Alomari;Senior Staff Specialist at Infineon Technologies;N/A;Stuttgart;https://www.linkedin.com/in/mohammed-alomari-b2a808204
+Zeynep;Oezdemir;Senior Specialist Site Planning Frontend @Infineon Technologies AG;N/A;Regensburg;https://www.linkedin.com/in/zeynep-%C3%B6zdemir-039798212
+Xavier;Duveau;Application Engineer at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/xavier-duveau-muc
+Laura;Frey;Quality Manager at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/dr-laura-frey-55a973164
+Alexandra;Wiechert;Senior Staff Engineer Physical design at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/alexandra-wiechert-159ab9268
+Bianka;Kho;Design Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/bianka-kho-b596a412
+Michael;Sax;*;N/A;Munich;https://www.linkedin.com/in/michael-sax-8b7878b9
+Krina Valentina;Panagou;Senior Embedded Software Engineer;N/A;Munich;https://www.linkedin.com/in/krina-valentina-panagou-b9288a10a
+Benjamin;Tutundzic;Senior Specialist Scrum Master at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/benjamin-tutundzic
+Ehmer;Yvonne;Kfm. Angestellte bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/ehmer-yvonne-44349195
+Hasan Sadat;Nabi;Project manager/ simulation expert at Infineon Technologies AG;N/A;Regensburg;https://www.linkedin.com/in/hasan-sadat-nabi-5171a623
+Stephan;M.;Systems Engineer Process Control Solutions bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/stephan-m-728b7013a
+Verena;Grube;Working Student @Infineon | M.Sc. Consumer Science @TUM;N/A;Munich;https://www.linkedin.com/in/verena-grube-135ba1216
+Lisa;Franz;Regional Product Management MOSFETs at Infineon;N/A;Germany;https://www.linkedin.com/in/lisa-franz-51222b175
+Anusch;Saffari;Business Analyst PDM bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/anusch-saffari-82b676122
+Nikolay;Kenarov;Principal Methodology Engineer Automotive Microcontroller Development at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/nikolay-kenarov-a566948
+Jonas;Bauer;Financial Business Division Analyst bei Infineon Technologies | Master of Science Management & Technology;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/jonas-bauer-2904a9198
+Andrea;Fohringer;Infineon Technologies AG;N/A;Regensburg;https://www.linkedin.com/in/andrea-fohringer-1909a1123
+Adnan;Kothawala;Senior Staff Engineer Component Verification at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/adnan-kothawala-88451b17
+Danail;Angelov;Specialist Manufacturing Strategy&Operations;N/A;Germany;https://www.linkedin.com/in/danail-angelov-472b34120
+Shashank;Karanth;Principal Application Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/shashank-karanth-86971413
+Ashish;Dabral;Staff Engineer (Product Development);N/A;Neubiberg;https://www.linkedin.com/in/dabralashish
+Alexandra - Daniela;Nitoiu;Application Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/alexandra-nitoiu
+Steven;Paduschek;Industrial Engineer;N/A;Regensburg;https://www.linkedin.com/in/steven-paduschek-320342179
+Linh;Le;Production Management Power MOSFET Automotive @ Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/linh-le-schliack-7a6684125
+Maximilian;Breitsameter;Werkstudent im Taktischen Einkauf bei Infineon Technologies | Beschaffungsmanagement;N/A;Munich;https://www.linkedin.com/in/maximilian-breitsameter
+Rachit;Kumar;Principal Engineer Automotive Traction inverter EV motor control expert;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/kumarrachit
+Gautier;Seidel;Principal Software Engineer at Infineon | Embedded Software | DevOps;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/gautierseidel
+Johannes;Koeck;Quality Manager Automotive Semiconductor bei Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/johannes-k%C3%B6ck-78417ab4
+Ivan;Georgiev;Senior Digital Design Engineer;N/A;Austria;https://www.linkedin.com/in/ivan-georgiev-512a7728
+Stephan;Leuschner;RF circuit design bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/stephan-leuschner-39bb6071
+Lucas;Reganaz;Senior Engineer NVM Reliability at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/lucas-reganaz
+Christoph;Muehlbauer;Prozessingenieur bei Infineon Technologies;N/A;Tegernheim;https://www.linkedin.com/in/christoph-m%C3%BChlbauer-89998a20b
+Eva-Cosmea;Fuhrmann;Financial Controller Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/eva-cosmea-fuhrmann
+Patrik;Schwarz;Development Engineer;N/A;Munich;https://www.linkedin.com/in/patrik-schwarz-65176830
+Xiaodong;Zhang;system application Engineer at Infineon technologies AG;N/A;Munich;https://www.linkedin.com/in/xiaodong-zhang-859a11a0
+Daniel;Pielsticker;Senior Engineer bei Infineon Technologies;N/A;Paderborn;https://www.linkedin.com/in/dapiel
+Elena;Kunz;Category Manager bei Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/elena-kunz-668437147
+Florian;Schmid;Quality Manager at Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/florian-schmid-89836a203
+Quint;Atol;Test Engineer;N/A;Wernau;https://www.linkedin.com/in/quint-atol-70621552
+Ivonne;Karl;Ingenieurin Materialbedarfsplanung und Controlling bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/ivonne-karl-4a58a319b
+Yao;Yang;Data Scientist bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dr-yao-yang-26340928
+Claudiu Sigmirean;Sebastian;Entwicklungslosbetreuer Frontend at Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/claudiu-sigmirean-sebastian-61275262
+Michael;Peth;Studium an der Hochschule Technische Universitaet Dresden;N/A;Germany;https://www.linkedin.com/in/michael-peth-a663ab29b
+Franz;Schauer;Concept & Requirements Engineer / Embedded Software / Functional Safety / Automotive / Robotics;N/A;Oberhaching;https://www.linkedin.com/in/fschauer
+Andreas;Weisgerber;Principal Engineer at Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/andreas-weisgerber-4600507
+Manish;Kumar;Senior Application Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/kmanish88
+Nutthamon;Nukooldit;Working Student at Infineon Technologies | B.Sc. Electrical Engineering and Information Technology at TU Muenchen;N/A;Munich;https://www.linkedin.com/in/nutthamon-nukooldit-481763210
+Tobias;Wildenauer;Infineon | Technische Universitaet Dresden | University of Alberta;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/tobias-wildenauer-16a8b61b8
+Franz;Wittwer;Engineer Process Integration;N/A;Parkstetten;https://www.linkedin.com/in/franz-wittwer-54375317a
+Markus;Ekler;Technical Marketing at Infineon Technologies;N/A;Feldkirchen;https://www.linkedin.com/in/markus-ekler-a960a91b7
+Tjark;Kloepper;Studio & Video Productions at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/tjark-kl%C3%B6pper-a6993a180
+Thomas;Schildbach;Das Leben ist zu kurz fuer irgendwann;N/A;Greater Dresden Area;https://www.linkedin.com/in/thomas-schildbach-8032b9117
+Milan Srndovic;PhD;Senior Staff Engineer Product Definition & System Architectures - Powertrain at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/milan-srndovi%C4%87-phd-70922a65
+Lars;Eckert;Physical Design Engineer at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/larseckert
+Martin;H.;Teamlead Backend Assembly HiRel bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/martin-hildebrandt-ammersee
+Michiel;Petrus;Quality Manager at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/michiel-petrus
+Daniel;Treiber;Systems Engineer @ Infineon Technologies;N/A;Loitzendorf;https://www.linkedin.com/in/daniel-treiber-6679a720a
+Siddharth;Gupta;Memory Design;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/siddharth-gupta-938a1a5
+Lucia;Holzinger;Assistant Engineer Product Engineering bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/lucia-holzinger-24280b259
+Grazvydas;Ziemys;Reliability Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/grazvydas-ziemys
+Ahmed Yasser;Mohammed;Senior Application Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/mohammed-ahmedyasser
+Daniel;Sanchez;Operations Planning and Controlling at Infineon Technologies | M.Sc. Management student at TU Muenchen;N/A;Munich;https://www.linkedin.com/in/danielss96
+Adrian;Hagen;In Ausbildung/Studium: Ostbayerische Technische Hochschule Regensburg;N/A;Barbing;https://www.linkedin.com/in/adrian-hagen-134687207
+Davide;Cassata;Smart Power IC Concept Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dcassata
+Katja;Baumgartner;Specialist Payroll & Time Management bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/katja-baumgartner-85920118a
+Johannes;Hess;Sit back. Relax. Fasten your seatbelt. Enjoy the journey.;N/A;Regensburg;https://www.linkedin.com/in/johannes-he%C3%9F-72873a177
+Antonio Javier Cabrera;Gutierrez;Senior Engineer System Architect TPM at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/antoniojaviercabreragutierrez
+Shahid;Abbas;Senior Project Leader;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/shahidabbas86
+Ivan;Kelava;Engineering Manager at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/ivan-kelava-038180277
+Tobias;Richter;Principal Engineer for Requirements Engineering;N/A;Neubiberg;https://www.linkedin.com/in/tobias-richter-960378236
+Sebastian;Fischer;Ingenieur bei Infineon;N/A;Regensburg;https://www.linkedin.com/in/dr-sebastian-fischer-82836b24b
+Slaven;Dekic;Field Application Engineer bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/slaven-dekic
+Siong Boon;Ong;Lead Principal Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/siong-boon-ong-61985612
+Matthias;Hueber;Softwareingenieur bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/matthias-hueber-a27ba5263
+Alexander;Alt;Project Manager @ Infineon Technologies;N/A;Straubing;https://www.linkedin.com/in/alexander-alt-24001020b
+Sebastian;Weiske;Senior Manager Strategy Development | Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/sebastian-weiske-318274163
+Christoph;Schinke;Package Technology Engineer bei Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/christoph-schinke-39704a11b
+Lena;Fuchshuber;Quality Engineer;N/A;Germany;https://www.linkedin.com/in/lena-fuchshuber-4b45271a7
+Tzu-Jung (Karen);Hsu;Infineon Technologies | Pricing Specialist;N/A;Munich;https://www.linkedin.com/in/tzu-jung-karen-hsu-0763281a2
+Tanja;Jaeckle;Financial Controller at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/tanja-j%C3%A4ckle
+Sebastian;Letz;Dr.-Ing. | Mechanical Simulation;N/A;Nuremberg;https://www.linkedin.com/in/sebastian-letz-ba9767117
+Rene;S.;Concept Engineer Power Device Technologies for E-Mobility bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/ren%C3%A9-s-a9402191
+Brian;Matius;ILM DWA (DMS Workflow Archiving);N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/brian-matius-97978139
+Nafiz;Soeyleyen;PhD candidate Infineon Technologies / M. Sc. Material Science KIT;N/A;Stuttgart Region;https://www.linkedin.com/in/nafiz-s%C3%B6yleyen-205591244
+Andreas;B.;Technical Marketing position sensors Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/andreas-b-4a647ba0
+Sandra;Asbeck;Laboringenieur im Zuverlaessigkeitslabor bei Infineon Regensburg;N/A;Laaber;https://www.linkedin.com/in/sandra-asbeck-9791a522b
+Viola;Rieger;Principal Systems Engineer Automotive Microcontrollers at Infineon Technologies AG;N/A;Germany;https://www.linkedin.com/in/violarieger
+Alexey;Evstifeev;Principal engineer at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/alexey-evstifeev-9288b829
+Thomas;Wimbauer;Principal Engineer Power Devices and Technology bei Infineon Technologies;N/A;Landau;https://www.linkedin.com/in/dr-thomas-wimbauer-5abb58159
+Adis;Bostandzija;Product Application Engineer for Power Modules in Solar and ESS;N/A;Germany;https://www.linkedin.com/in/adis-bostandzija-b320651a3
+Alexander;Seimert;Customer Complaint Manager Automotive Products bei Infineon Technologies;N/A;Poing;https://www.linkedin.com/in/alexander-seimert-107b2b1b4
+Alexander;Trax;Ramp Up & Change Manager bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/alexander-trax-342623213
+Hoda;Thabet;Senior Staff Physical Design Methodology at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/hoda-thabet-22696a251
+Hanna;Raithel;Senior Engineer Line Control bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/hanna-raithel
+pierfrancesco;intranuovo;Senior Manager at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/pierfrancesco-intranuovo-49260027
+Amir;Ghaderi;Senior Staff Innovation Engineer @ Infineon Technologies | MEMS Optical Design Gas Sensors;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/amirghaderi
+Alexander;Kaufmann;Doktorand bei Infineon Technologies Dresden & TU Bergakademie Freiberg;N/A;Freiberg;https://www.linkedin.com/in/alexander-kaufmann-5ab208215
+Thomas;Kaestner;Senior Projektleiter Infineon Technologies AG;N/A;Greater Dresden Area;https://www.linkedin.com/in/thomas-k%C3%A4stner-85a82867
+Dirk;Westerholt;Senior Account Manager at Infineon Technologies;N/A;Forchheim;https://www.linkedin.com/in/dirk-westerholt-16682a109
+Derya;Bessinger;Quality Manager for Automotive Semiconductors at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/derya-bessinger
+Christoph;Schuette;Senior Manager Finance at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/christoph-sch%C3%BCtte-806625114
+Niklas;Paetzold;Entwicklungsingenieur fuer Automotive Power Module;N/A;Germany;https://www.linkedin.com/in/niklas-p%C3%A4tzold-4b8295236
+Jan;Papadoudis;Principal Engineer Data Science bei Infineon Technologies;N/A;Greater Hamburg Area;https://www.linkedin.com/in/jan-papadoudis-b826a2b8
+Uwe;Stein;Line Expert ll WT bei Infineon Technologies Dresden;N/A;Greater Dresden Area;https://www.linkedin.com/in/uwe-stein-41825621b
+Josafath;Lopez;Manager Intercompany Shipment at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/josafath-l%C3%B3pez-1103588a
+Filipe;Lopes;Senior Manager Operations Finance at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/filipe-lopes-55125413
+Simon;Freund;Senior Layout Specialist bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/simon-freund-79b084309
+Mario;Baier;Werkstudent Infineon Technologies M.Sc. TU Muenchen;N/A;Munich;https://www.linkedin.com/in/mario-baier-a8409030a
+Anna-Maria;Meindl;Ingenieur bei Infineon Technologies;N/A;Langquaid;https://www.linkedin.com/in/anna-maria-meindl-8067ab315
+Simon;Stadler;Senior Engineer bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/simon-stadler-299baa2a6
+Nicolas;Dantscher;Masterand bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/nicolas-dantscher-333849311
+Shahab Ud;Din;Semiconductor Test Engineer | Specializing in Data Sheet Parameter Measurements | Ensuring Precision and Quality Measurements;N/A;Munich;https://www.linkedin.com/in/shahab-ud-din-bb721a179
+Jasmin;Mittermeier;Executive Assistant to CDSO;N/A;Munich;https://www.linkedin.com/in/jasmin-mittermeier-754824144
+Youssef;Tarkhan;Infineon Technologies I TUM I Embedded Systems I UWB;N/A;Munich;https://www.linkedin.com/in/yousseftarkhan
+Bassem;Trifa;M.Sc. Robotics Cognition Intelligence @ TUM | Working Student @ Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/bassem-trifa-87286a170
+Diana;Avram;Technical Marketing | Applications Engineer | Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/diana-avram-872970151
+Marius;Wolf;Diversity & Inclusion Specialist at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/marius-wolf
+Victor;Tomashevich;Principal Algorithm Engineer Radar Sensing at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/dr-victor-tomashevich-41999a20
+Shishir Kulashekara;Chakravarthy;Staff Engineer Digital Design and Concept at Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/skcshishir
+Anton;Hallinger;Senior IT Manager Customer Interaction Solutions;N/A;Pellheim;https://www.linkedin.com/in/anton-hallinger-3ab74210b
+Wei Chen;Chiu;Student at Technische Universitaet Muenchen;N/A;Germany;https://www.linkedin.com/in/weichenchiu
+Juergen;Lindinger;Senior Principal Engineer IT at Infineon Technologies AG;N/A;Regensburg;https://www.linkedin.com/in/j%C3%BCrgen-lindinger-95246bba
+Shilpa;Ramachandran;Automotive Quality Contract and Compliance @Infineon;N/A;Regensburg;https://www.linkedin.com/in/ramachandranshilpa
+Michael;Schinke;Vice President Marketing Communications at Infineon Technologies AG;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/michael-schinke-0aa0901
+Jonathan;Schmitt;Global Application Manager - Renewable Energy at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/jonathan-lukas-schmitt
+Anish;Acharya;Software Engineer @ Infineon;N/A;Munich;https://www.linkedin.com/in/anish-acharya-57ab99155
+Bhawna;Verma;Senior Engineer at Infineon Technologies;N/A;Neukeferloh;https://www.linkedin.com/in/vermabhawna
+Malek;Amiri;Studium: Hochschule Muenchen;N/A;Munich;https://www.linkedin.com/in/malek-amiri-10ba17241
+Fabio del;Giudice;Physicist | Senior Project Leader at Infineon;N/A;Munich;https://www.linkedin.com/in/dr-fabio-del-giudice
+Anastasiia;Tyshchenko;Product Manager for Consumer Sensors;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/anastasiia-tyshchenko-035818187
+Rishabh;Raj;EMEA Customer Management/ Supply Chain Management/ Logistics solution;N/A;Germany;https://www.linkedin.com/in/rishabh-raj-b96a98197
+Michael;Fried;IT HR Solution Architect ServiceNow;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/michael-fried-66770819a
+Michael;Steinbach;Senior Director & Corporate Legal Counsel (Syndikusrechtsanwalt) bei Infineon Technologies AG;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/michael-steinbach-52a952183
+Chander;Kumar;Hardware Concept Engineer Automotive MCUs;N/A;Munich;https://www.linkedin.com/in/chander-kumar-23782372
+Laurenz;Leipner;Public Policy Specialist Infineon Technologies AG;N/A;Berlin;https://www.linkedin.com/in/laurenz-leipner-4b0a53157
+Alessio;Scavuzzo;Senior Device Development Simulation Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/alessio-scavuzzo-0b34b993
+Christoph;Ott;Senior Manager Equipment Engineering bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/christoph-ott-bb7343131
+Erik;Bonk;Studying MS Micro- and Nanotechnology at Hochschule Muenchen;N/A;Munich;https://www.linkedin.com/in/erik-bonk-1743a7233
+Lea;Butgereit;-;N/A;Germany;https://www.linkedin.com/in/lea-butgereit-8bb1b515b
+Goekcem;Cakir;Working Student Infineon | M.Sc. Management & Technology TU Muenchen | Operations & Supply Chain Management;N/A;Munich;https://www.linkedin.com/in/gokcemcakir
+Mohamed;Youssef;Senior Supply Chain Planner & Ramp-Up Manager for Automotive Division at Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/m0hyoussef
+Digvijay;Raghunathan;Power Electronics Engineer | Infineon Technologies | BorgWarner;N/A;Munich;https://www.linkedin.com/in/digvijayraghunathan
+Alvin;John;Advanced Quality Engineer at Infineon Technologies;N/A;Lippstadt;https://www.linkedin.com/in/alvin-john
+Ahmed Aziz;JOUILI;Working Student @Infineon Technologies | Data/DL Enthusiast;N/A;Munich;https://www.linkedin.com/in/azizjouili
+Dipl. Ing Fabian;Schwaiger;Head of Internet bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/schwaigerf
+Manuel;Hollfelder;Senior Manager Solutions & Application Synergies;N/A;Bavaria, Germany;https://www.linkedin.com/in/manuel-hollfelder
+Ting-Li;Hsu;Analog Design Engineer;N/A;Munich;https://www.linkedin.com/in/ting-li-hsu-366785b3
+Evanthia-Chrysanthi;Kounoupioti;Electrical Engineering and Information Technology;N/A;Germany;https://www.linkedin.com/in/evanthia-chrysanthi-kounoupioti-62b09b193
+Christian;Koeppler;Complaint Manager Automotive bei Infineon Technologies | Lieferantenmanagement | Spezialist Spritzgussverfahren;N/A;Munich;https://www.linkedin.com/in/christian-k%C3%B6ppler-1b16701a4
+Shravan Kumar;Bommisetti;Senior Product Application Engineer at Infineon Technologies AG;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/shravan-kumar-bommisetti-981329128
+Elbert;Yogawisesa;EI @ TUM | Infineon | TUM Hyperloop;N/A;Germany;https://www.linkedin.com/in/elbertyogawisesa
+Patrick;Woehe;Senior Data Analyst | Python | SQL | Tableau | Java;N/A;Munich;https://www.linkedin.com/in/patrick-w%C3%B6he-86056b16b
+Mohamed-Samy;Eid;Project Manager Design Systems at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/mohamed-samy-eid-180a7681
+Vignesh Vinod;Maniyalath;Digital Verification Engineer;N/A;Unterhaching;https://www.linkedin.com/in/vignesh-vinod-maniyalath-83288595
+Egla;Derraj;Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/egla-derraj-644547178
+Monideep;Bora;Embedded Systems Engineer at Infineon Technologies AG | Deutschlandstipendiat;N/A;Neubiberg;https://www.linkedin.com/in/monideepbora
+Michael;Zahnbrecher;Strategy & Board Communications bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/michael-zahnbrecher-133771108
+Yvonne;Pottgiesser;Senior Staff Engineer bei Infineon Technologies AG Munich;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/yvonne-pottgie%C3%9Fer-71339648
+Tamara;Moest;Teamassistentin bei Infineon;N/A;Augsburg;https://www.linkedin.com/in/tamara-m%C3%B6st-b8864315b
+Monika;Damor;Staff Engineer at Infineon Technologies Munich;N/A;Munich;https://www.linkedin.com/in/monica-damor
+Zehua;Zhang;Software Quality Engineer @Infineon | AURIX(tm) MCU Tools Development | Technical Marketing;N/A;Munich;https://www.linkedin.com/in/zehua-zhang-tum
+Isabella;Roegner;Product Marketing Manager Automotive Microcontroller / Smart Sensing at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/isabella-r%C3%B6gner-a56b11129
+Akanksha;Nayak;Staff Product Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/akankshanayak
+Gokul;Sharma;Systems Application Engineer @ Infineon Technologies | Master's in Electrical Engineering;N/A;Zorneding;https://www.linkedin.com/in/sharmagokul
+Dmytro;Kysylychyn;PhD | Principal Engineer | GaN Test Development at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/dmytro-kysylychyn
+Philipp;Bender;Staff Engineer Power Device Test Methodology;N/A;Germany;https://www.linkedin.com/in/philipp-bender-967a5717a
+Magdalena;Muenker;R&D silicon technologies Ph.D. experimental physics.;N/A;Munich;https://www.linkedin.com/in/magdalena-muenker-24649a245
+Mert;Sarac;Msc. Student at TU Muenchen;N/A;Germany;https://www.linkedin.com/in/meertsaraac
+Matthias;Muenchmeier;Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/matthias-m%C3%BCnchmeier-592a16154
+Marc;Fehlhaber;Computer science at TUM;N/A;Wolfratshausen;https://www.linkedin.com/in/marc-fehlhaber-046b8320a
+Long;Le;M.Sc. Student an der OTH Regensburg;N/A;Regensburg;https://www.linkedin.com/in/vietlongle
+Michael;Kurten;Senior Engineer Physical Board Design;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/michaelkurten
+Egemen Baris;Durmaz;Part-Time Software Developer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/egemen-baris-durmaz
+Hendrik;Buecker;Quality Engineer at Infineon Technologies;N/A;Paderborn;https://www.linkedin.com/in/hendrik-b%C3%BCcker-8b43a11b6
+Aravind Raj;.R;Senior Staff Specialist - Defect Engineering;N/A;Germany;https://www.linkedin.com/in/aravind-raj-r-55082127b
+Selin;Pulizzotto;Media Informatics @ LMU;N/A;Munich;https://www.linkedin.com/in/selinpulizzotto
+Naomi;Fink;Working student at Infineon Technologies AG;N/A;Putzbrunn;https://www.linkedin.com/in/naomi-fink-119986211
+Ozan;Yurduseven;PhD Mm-wave antenna engineer;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/ozan-yurduseven-5499284a
+Maximilian;Wagner;Specialist Export Control at Infineon Technologies AG;N/A;Putzbrunn;https://www.linkedin.com/in/maximilian-wagner-b0524022b
+Lawrence;Huang;AI/DL in Supply Chain Innovation @ Infineon | M.Sc. Student @ TUM;N/A;Munich;https://www.linkedin.com/in/lawrence-huang-6910161b9
+Christian;Voit;Manager Finance Development at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/dr-christian-voit
+Simon;Lovald;Functional Verification Engineer at IFX Munich;N/A;Munich;https://www.linkedin.com/in/simonlovald
+Katrin;Schumacher;Junior Controller at Benteler Group;N/A;Munich;https://www.linkedin.com/in/katrin-schumacher-84b03b11b
+Hannah;Weinbrenner;IGP Trainee Sales Marketing Operations @ Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/hannah-weinbrenner-4b500a1b5
+Gert;Koebernik;Faster safer more reliable;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/koebernik
+Khaliff;Karim;Production Management Automotive MOSFET at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/khaliff-karim-275384151
+Maximilian;Demmel;Master Thesis Student at Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/maximilian-demmel-6911891a5
+Nadar;Ali;--;N/A;Regensburg;https://www.linkedin.com/in/nadar-ali-353357146
+Jerome;Sanchez;RF/AMS Verification Lead;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/jeromesanchez
+ATIF;JAVED;Senior Engineer in Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/atifjaved5
+Lennert;Schwart;Senior Quality Manager @ Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/lennert-schwart-252276b6
+Ning-Hui;L.;Technology Development Engineer at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/emily-ning-hui-lu
+Anna;Bassan;PO High Voltage Modules Chips & Discretes @ Infineon | Ex-TI | MBA Candidate @ Frankfurt School of Finance & Management;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/annabassan
+Florian;Steinbauer;Unit Process Development bei Infineon Technologies Regensburg;N/A;Regensburg;https://www.linkedin.com/in/florian-steinbauer-136a63162
+Laura;Poenip;In Ausbildung/Studium: Universitaet Bayreuth;N/A;Bayreuth;https://www.linkedin.com/in/laura-p%C3%B6nip-6a6225205
+Esmat;Abdelmalek;Digital Design Engineer;N/A;Munich;https://www.linkedin.com/in/esmatanis
+Florian;Lindner;Dr. rer. nat. | Project Manager bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/florian-lindner-4004b01a3
+Alexander;Gundel;Automation Engineer at Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/alexander-gundel-749585253
+Steffen;Kaden;Princ Process Technician at GLOBALFOUNDRIES;N/A;Greater Dresden Area;https://www.linkedin.com/in/steffen-kaden-7a8b06129
+Santhosh;Raju;Design Verification Engineer;N/A;Munich;https://www.linkedin.com/in/santhosh13
+Maximilian;Koegler;Compliance Communication & Design;N/A;Regensburg;https://www.linkedin.com/in/maximilian-k%C3%B6gler-60a734198
+M.Sc. Stat. Viktoriya;B.;Global Data Analyst HR Compensation & Benefits;N/A;Munich;https://www.linkedin.com/in/m-sc-stat-viktoriya-b-6950a0257
+Johanes Andrian;Kartono;Working Student at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/andriankartono
+Elisabeth;Hiltner;Package Design Engineer bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/elisabeth-hiltner-997a0a209
+Maximilian;Henke;Qualitaetsingenieur bei Infineon Technologies AG;N/A;Anröchte;https://www.linkedin.com/in/maximilian-henke-b935b6252
+Amarjit;Pattnaik;System OwnerPLM ( PTC Windchill Thingworx);N/A;Munich;https://www.linkedin.com/in/amarjit-pattnaik-6b944b90
+Christoph;Schmitt;Head of Analytics & Simulation;N/A;Bavaria, Germany;https://www.linkedin.com/in/christophschmittonlinkedin
+Luisa;F.;working student @InfineonTechnologies geology @TUM/LMU;N/A;Munich;https://www.linkedin.com/in/luisa-f-b68575222
+Farhan Bin;Khalid;Lead Principal System Application Engineer at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/farhanbinkhalid
+Martin;Schreiber;Dr.-Ing. | Master Data Governance and Analytics;N/A;Munich;https://www.linkedin.com/in/martin-schreiber-312009205
+Nahush;B.;Senior Engineer | Analog Methodology Implementation | AMS | Layout | bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/nahushbapat
+Markus;Petrinka;Staff Engineer System Power Design (Mixed Signal);N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/markus-petrinka-654b5
+Corinna;Conrady;Senior Manager Demand Management;N/A;Munich;https://www.linkedin.com/in/corinna-conrady-57447482
+Jing;L.;Syndikus-Steuerberaterin Fachberaterin fuer Internationales Steuerrecht;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dr-jing-l-627375123
+Philipp;Gaebler;Senior Specialist;N/A;Germany;https://www.linkedin.com/in/philipp-g%C3%A4bler-b6749790
+Roya;Abarghooei;Working Student at Infineon | Business Psychology and Consulting (M.Sc.);N/A;Munich;https://www.linkedin.com/in/roya-abarghooei-1157a8215
+Phi;Tran;Senior Specialist Master Data Governance at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/phi-tran-a70a75164
+Niklas;Neuhaus;Ingenieur Prozessentwicklung bei Infineon Technologies AG;N/A;Germany;https://www.linkedin.com/in/niklas-neuhaus-a71a95283
+Kunjan;P.;Senior Field Application Engineer @ Infineon Technologies | Scrum certified Product owner;N/A;Munich;https://www.linkedin.com/in/kunjan-patel-77735557
+Michael;Beetz;Failure Analysis / Digital Transformation / Custom Software Solutions;N/A;Munich;https://www.linkedin.com/in/michaelbeetz
+Julius;Schmidkonz;Manager Industrial Engineering at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/julius-schmidkonz
+Philipp;E.;Bachelor of Science, Working Student Project Management, Student Technical Consulting and Management (M. Sc.);N/A;Soest;https://www.linkedin.com/in/philipp-e-27267a1b8
+Ruslan;Nolte;Key-Account-Manager bei Infineon Technologies | Elektro- und Informationstechnik;N/A;Langen;https://www.linkedin.com/in/ruslan-nolte-07b45791
+Sebastian;Kellner;Chemical Engineer @ Infineon Technologies;N/A;Geseke;https://www.linkedin.com/in/sebastiankellner255
+Marvin;Gockel;Requirements Management Methodology;N/A;Hamm;https://www.linkedin.com/in/marvin-gockel-35320320a
+Alexander;Linack;Staff Engineer bei Infineon Dresden;N/A;Dresden;https://www.linkedin.com/in/alexander-linack-4b9a10126
+Daniela;Trombetti;Account Manager at Infineon Technologies / Enthusiastic engineer & proud mom;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/daniela-trombetti-89b89817
+Vanessa;Weith;Director Unit Process Development bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/dr-vanessa-weith-b31943275
+Bernd;H.;Senior Manager at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/kohlerbernd
+Petru;Bacinski;Concept Engineer Automotive Microcontroller bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/petru-bacinski-632189148
+Rebecca;Volmert;Production Manager bei Infineon Technologies;N/A;Paderborn;https://www.linkedin.com/in/rebecca-volmert-6393b2237
+Lu;Yen-Chin;Deputy Manager Business Development;N/A;Munich;https://www.linkedin.com/in/yen-chin-monica-lu-538947a0
+Sebastian;Michael;Engineer Equipment bei Infineon Technologies;N/A;Coswig;https://www.linkedin.com/in/sebastian-michael-3b9ba51b8
+Sven;Wachsmuth;Staff Maintenance Technician bei Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/sven-wachsmuth-a70304123
+Iulia - Eliza;Tinca;Senior Staff Engineer Thermo-Mechanical Simulation at IFX;N/A;Regensburg;https://www.linkedin.com/in/iulia-eliza
+Sebastian;Absenger;Senior Manager Product Marketing bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/sebastian-absenger-63867112
+Jacqueline;Hierl;Enthusiastic data analyst with a passion for innovative technologies and continuous education;N/A;Regensburg;https://www.linkedin.com/in/jacqueline-hierl-22bb81181
+Fabian;Proebster;Reliabillity Engineer at Infineon Technologies;N/A;Unterhaching;https://www.linkedin.com/in/fabian-proebster-00b785127
+Kristina;Opitz;Office Supervisory Board - Executive Assistant to the Chairman Dr. Herbert Diess;N/A;Munich;https://www.linkedin.com/in/kristina-opitz-563b28264
+Simon;Greene;Patents Counsel at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/simon-greene-a2b2226
+Michael;F.;Every power semiconductor needs a home - power modules as an enabler for electrified powertrains;N/A;Neumarkt in der Oberpfalz;https://www.linkedin.com/in/michael-f-332234a8
+Thomas;Burkhardt;Senior Supervisor Manufacturing bei Infineon Technologies;N/A;Greater Dresden Area;https://www.linkedin.com/in/thomas-burkhardt-5945861b
+Moritz;Baumeister;Studium an der Universitaet Regensburg;N/A;Roding;https://www.linkedin.com/in/moritz-baumeister-067611251
+Ekremhan;Tuncer;Software Developer;N/A;Bavaria, Germany;https://www.linkedin.com/in/ekremhan-tuncer-8162b894
+Anna;Filatova;Capacity Alignment Planner at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/anna-filatova-0a9a6ba7
+Alexander;Winkler;Supplier Quality Management bei Infineon Technologies AG;N/A;Greater Bielefeld Area;https://www.linkedin.com/in/alexander-winkler-6b951570
+Claudia;Zintz;Automotive Microcontroller bei Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/claudia-zintz-7a7493151
+Carola;Reggiani;MBA Senior Manager Sales Operations @Infineon Technologies AG;N/A;Bavaria, Germany;https://www.linkedin.com/in/carola-reggiani
+Anna;Hopf;Infineon Technologies AG | Senior Specialist Supply Chain Planning & Ramp-Up Management;N/A;Munich;https://www.linkedin.com/in/anna-hopf
+Thomas;Friedrich;Senior Manager Corporate Finance;N/A;Munich;https://www.linkedin.com/in/thomas-friedrich-57504677
+Jisun;Kim;Principal engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/jisun-kim-bb7831118
+Torsten;Lesle;R&D Messtechnikexperte bei Infineon Technologies;N/A;Warstein;https://www.linkedin.com/in/torsten-lesle-9082271b0
+Patrick;Digel;Product Line Controlling bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/patrick-digel-b60346ab
+Syed Shamsul;Arefin;Principal Engineer at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/syed-shamsul-arefin-14518555
+Frank;Schnetgoeke;Qualitaetsingenieur bei Infineon Technologies;N/A;Warstein;https://www.linkedin.com/in/frank-schnetg%C3%B6ke-65974621a
+Gerhard;Greisle;Projektmanager bei Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/gerhard-greisle-887959137
+Burkart;Schneiderheinze;Lead Principal Engineer bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/burkart-schneiderheinze-5b66552a0
+Seita;Onishi;Staff Engineer Process Development at Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/seita-onishi-19a37122a
+Kai-Uwe;Gork;Manager Material Planning bei Infineon Technologies Dresden;N/A;Greater Dresden Area;https://www.linkedin.com/in/kai-uwe-gork-184218175
+Muhammad;Yasir;Project Manager at Infineon Technologies;N/A;North Rhine-Westphalia, Germany;https://www.linkedin.com/in/muhammad-yasir-b0297193
+Sabrina;B.;Project Manager at Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/sabrina-b-74231221a
+Tom;Mauersberger;Senior Specialist Product Engineering bei Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/tom-mauersberger-801205246
+Mustafa;Incebacak;RF Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/mustafa-incebacak-8409a213
+Eric;Metzlaff;,,Der Kluge lernt aus allem und von jedem der Normale aus seinen Erfahrungen und der Dumme weiss alles besser." -Sokrates-;N/A;Dresden;https://www.linkedin.com/in/eric-metzlaff-9a9479234
+manuel;Huber;make IT happen;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/manuelhuber
+Miriam;Wylezich;Manager Financial Controlling @ Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/miriam-wylezich-585679163
+Andrea;D'Aquino;Manager Technology Standardization and Industry Associations @ Infineon;N/A;Neubiberg;https://www.linkedin.com/in/andreadaquino130884
+Hanen;Jammoussi;RTL designer and systems integration expert at Intel Corporation;N/A;Germany;https://www.linkedin.com/in/hanen-jammoussi-460b405
+Marlene;Barbosa;Director Software Business Setup Transformation at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/marlene-barbosa-78a54a9
+Fabian;Schnoy;Quality Management Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/fabian-schnoy-13b011206
+Kilian;Gramueller;Account Manager @ Infineon;N/A;Munich;https://www.linkedin.com/in/kilian-gramueller
+Alexandra;Bauer;Senior Manager Warehouse & Transit;N/A;Regensburg;https://www.linkedin.com/in/alexandra-bauer-crazyhill
+Florian;Gruber;Ingenieur fuer Stabilitaet und Digitalisierung bei Infineon Dresden;N/A;Dresden;https://www.linkedin.com/in/dr-florian-gruber-856365248
+Safak;Kececi;Safak Kececi Head of Process Integration Product Engineering at Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/safakkececi
+Kajetan;Nuernberger;Software Concept Engineer bei Infineon Technologies;N/A;Garching;https://www.linkedin.com/in/kajetan-n%C3%BCrnberger-3293a4157
+Haris;Tsilikas;Senior Manager Antitrust Governance Infineon;N/A;Munich;https://www.linkedin.com/in/haris-tsilikas-34567372
+Riyaz;M.;Senior Staff Engineer at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/riyazmohideen
+Ifechukwu Stella;Onyekonwu;2X Salesforce CRM Certified | Salesforce Consultant | CPQ Specialist | Not-for-profit Consultant | Business Analyst | R&D Communication Specialist;N/A;Germany;https://www.linkedin.com/in/ifechukwu-stella-onyekonwu-099578206
+Johannes;Ernst;System Application Engineer bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/johannes-ernst-b80b4823a
+Michael;Eglmeier;Dual Student at Infineon Regensburg;N/A;Regensburg;https://www.linkedin.com/in/michael-eglmeier-4ba281317
+Sefa Hasan;Demiroez;Vielseitiger Ingenieur der Qualitaet Marketing und Vertrieb verbindet | Qualitaet kostet aber fehlende Qualitaet kostet mehr.;N/A;Letmathe;https://www.linkedin.com/in/sefa-hasan-demir%C3%B6z-78aa9b2b2
+Masoud;Salehi;DevOps Engineer at Infineon Technologies | Master of Computer Science at Passau University;N/A;Passau;https://www.linkedin.com/in/masoud-salehi-9622791b7
+Mithilesh;Murali;Infineon Technologies | Dassault Systemes | FLIX | M.Sc. Management @ TUM | Samsung;N/A;Munich;https://www.linkedin.com/in/mithileshmurali
+Muhammad;Khattab;Software Engineer | M.Sc. Biomedical Computing;N/A;Munich;https://www.linkedin.com/in/msskzx
+Shaima Subrina;Nigar;Master's Student at Ostbayerische Technische Hochschule (OTH) Regensburg;N/A;Regensburg;https://www.linkedin.com/in/shaima-subrina-nigar-903002232
+Sarah;Hemmer;Software Product Management at Infineon & climbing mountains;N/A;Germany;https://www.linkedin.com/in/sarahmhemmer
+Nagma;Sheikh;Senior Executive Assistant at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/nagma-sheikh-006551118
+Suruchi;Kumari;Engineer Digital Functional Verification at Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/suruchikumari4036
+Shivangi;Singh;Ramp up and Change Manager for Supply Chain at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/shivangi-singh16
+Nathalie;Riphaus;Senior Director & Product Group Head at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/nathalie-riphaus
+Herdiana;Ramadhani;Working Student at Infineon Technologies | Business Administration at Hochschule Muenchen;N/A;Munich;https://www.linkedin.com/in/herdiana-ramadhani-982751238
+Wan-Pei;Liao;Supply Chain Planner @ Infineon | Management and Technology @ TUM;N/A;Munich;https://www.linkedin.com/in/wan-pei-liao-8b1a69165
+Manoj Kumar;Singh;PDK Engineer at Infineon Technologies | Ex-Intel | Ex-NXP | M.S in Microelectronics & Microsystems at TUHH;N/A;Taufkirchen;https://www.linkedin.com/in/manoj-kumar-singh-40426b122
+Teresa;Battaglini;M.Sc. BWL @ Universitaet Regensburg;N/A;N/A;https://www.linkedin.com/in/teresa-battaglini-a94a9323a
+Tommy CH;Chung;Supply Chain & Ramp-up Specialist @ Infineon | M.Sc. Management & Technology @ TUM;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/tommy-ch-chung
+Dino;Mocking;MSc Physics @ TUM | Thesis @ Infineon;N/A;Munich;https://www.linkedin.com/in/dinomocking
+Jose;Gonzalez-Conde;Driving the future of Automotive Smart Power Solutions @ Infineon | TUM MSc Management (Top 5%);N/A;Munich;https://www.linkedin.com/in/jose-luis-gonzalez-conde
+Abdul;Hannan;Product at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/abdul-hannan-4435054a
+Peter J.;FRANK;Director Test Systems Development bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/peter-j-frank-58ab44168
+Linh;Nguyen;HR Technical Expert ServiceNow at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/linh-nguyen-95a090176
+Markus;Hager;Authentic and always curious;N/A;Regensburg;https://www.linkedin.com/in/markushager
+Amal;Mabrouk;Manager Test Development at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/amal-mabrouk-29508795
+Bernhard;Lippmann;Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/bernhard-lippmann-020b7011
+Evtim;Kostadinov;Working student by Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/evtim-kostadinov-52a8a71a2
+Andrea;Gallone;IC Design Engineer;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/andrea-gallone-6b816295
+Malika;Khasanboeva;Master Student at TUM SoM | Working Student at Infineon;N/A;Munich;https://www.linkedin.com/in/malika-khasanboeva
+Omar;Triki;Senior Marketing Manager at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/omar-triki-769850203
+Yashada;Shinde;Master thesis student || Intern at Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/yshinde04
+Rajner;Kaja;Student at Technische Universitaet Muenchen;N/A;Munich;https://www.linkedin.com/in/rajner-kaja-77313a181
+Simon;Peschke;Project Manager (IPMA Level C);N/A;Aßling;https://www.linkedin.com/in/dr-simon-peschke-9b5778137
+Jonas;Halverscheid;Experienced Technical Communication Professional | IT Business Analyst at Infineon #WeAreInfineonIT | Expert in Technical Documentation Solutions;N/A;Munich;https://www.linkedin.com/in/jonas-halverscheid
+Philipp;Gey;Analog/Mixed-Signal Design Engineer;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/philipp-gey-3b2a4b247
+Ilaria;Imperiale;Modeling and Simulation Engineer at Infineon Technologies AG - Power semiconductor devices;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/ilaria-imperiale-93880398
+Juan;Cruz-Cozar;Electronics Engineer | PhD Candidate @ Infineon Technologies & University of Granada;N/A;Munich;https://www.linkedin.com/in/juancruzcozar
+Martin;Zaboli;Senior Manager Supply Chain Management @Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/martin-zaboli-05bb1b57
+Rupert;Strenz;Electrical Engineering and Information Technology @ Technical University of Munich;N/A;Munich;https://www.linkedin.com/in/rupert-strenz-13055b225
+Nikolaus;Fichtner;Head of RF Product Development at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/nikolaus-fichtner-94610449
+Daniel Fonseca da;Silva;Chemical Engineering Student @ TUM;N/A;Munich;https://www.linkedin.com/in/daniel-fonseca-da-silva-4b1443235
+Shamsuddin;Ahmed;Automotive/consumer/industrial Radar system | System & application engineering | RF & Millimeter-wave | High frequency PCB technology | Senson/Hardware development | Technical marketing;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/shamsuddinahmedrumi
+Antisa;Qipro;M.Sc. in Management & Technology TUM | ATV Finance Controlling @ Infineon;N/A;Munich;https://www.linkedin.com/in/antisa-qipro-3763b61b5
+Laurent;Millou;Senior Staff Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/laurent-millou-2982b58
+Korbinian;Reiser;Device Engineer bei Infineon Technologies;N/A;Ottobrunn;https://www.linkedin.com/in/reiserk
+Baptiste;Perier;IGP Trainee @Infineon;N/A;Munich;https://www.linkedin.com/in/baptiste-perier-a600331b2
+Vincent;Lami;Senior Project Leader @ Infineon;N/A;Neubiberg;https://www.linkedin.com/in/vincent-lami-8463a446
+Solveig Marie;Kleist;It's not about ideas. It's about making ideas happen. (Scott Belsky);N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/solveig-marie-kleist-786332107
+Anna;Duecker;Account-Manager bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/anna-d%C3%BCcker-2a5647169
+Xin Ni;Yong;Specialist Reliability at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/xinniyong0610
+Mert;K.;Computational Engineer & Mechanical Engineer;N/A;Munich;https://www.linkedin.com/in/mertkayabek
+Alessandro;Cesareni;Senior Procurement Engineer at Infineon Technologies - M.Sc Nanoscience Nanotechnology and Nanoengineering;N/A;Munich;https://www.linkedin.com/in/alessandro-cesareni
+Elif;Guevercin;M.Sc in Mathematics at TUM;N/A;Germany;https://www.linkedin.com/in/elif-g%C3%BCvercin-44a6b1140
+Rajeeva Kikkeri Nagaraja;Setty;Qualification Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/rajeevakikkeri
+Anshuma Pathak Ph;D;Senior Manager Package Reliability;N/A;Munich;https://www.linkedin.com/in/anshuma-pathak-ph-d-b5046385
+Zuemruet;Sevinc;Quality Manager Automotive;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/zumrutsevinc
+LeongWai;Tan;Production Manager at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/leongwai-tan-4abaa36
+Thomas;Mundigl;Principal Engineer Wet Processes bei Infineon Technologies;N/A;Nittendorf;https://www.linkedin.com/in/thomas-mundigl-309a7b218
+Kaan;Serdar;Data Analytics Working Student at Infineon | MSc Student at TUM;N/A;Munich;https://www.linkedin.com/in/kaanserdar
+Hao;Li;Senior Expert RF Circuit Design bei Infineon Technologies AG;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/hao-li-92511b37
+Stefan;Perau;Senior Staff Engineer at Infineon Technologies;N/A;Unterhaching;https://www.linkedin.com/in/stefan-perau-122b18236
+I-Cheng;Peng;Python Developer Memory Design Engineer Circuit Design Engineer;N/A;Neubiberg;https://www.linkedin.com/in/i-cheng-peng
+Johannes;Hofmann-Wellenhof;Principal Engineer Sensor Systems & IoT;N/A;Munich;https://www.linkedin.com/in/johanneshofmannwellenhof
+Onur;Kaya;Senior Specialist Warehouse Expert bei Infineon Technologies;N/A;Greater Bielefeld Area;https://www.linkedin.com/in/onur-kaya-4a3992197
+Sebastian;Steinhoefer;--;N/A;Starnberg;https://www.linkedin.com/in/sebastian-steinh%C3%B6fer-3a3a20148
+Victoria;Wagner;Quality Manager at Infineon Technologies AG | Driving reliable and innovative MEMS products;N/A;Munich;https://www.linkedin.com/in/victoria-wagner-4a40aa222
+James;Bezzina;Process Engineer/Chemical Engineer/Chemist;N/A;Dresden;https://www.linkedin.com/in/jamespaulbezzina
+Xiang (Helen);Li;Senior Staff Application Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/xiang-helen-li-1569a2140
+Gaurav;Jain;Functional Safety Quality Manager | Verification Manager | Presilicon Verification;N/A;Germany;https://www.linkedin.com/in/gauravjain08
+Kristian;Waldschmidt;Procurement Strategy @ Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/kristian-waldschmidt
+Paolo;ferrari;Hardware and Network Engineer presso SYSTEM LOGISTICS;N/A;Regensburg;https://www.linkedin.com/in/paolo-ferrari-659a57201
+Naqash;Naveed;Electrical Engineer | Embedded Software | RTL Design | Systems Engineer;N/A;Munich;https://www.linkedin.com/in/naqashnvd
+Spyridon;Pappas;Simulation Engineer for Power Semiconductor Devices at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/spyridon-pappas
+Hassan;Ali;Power Module Development Engineer @ Infineon;N/A;Soest;https://www.linkedin.com/in/hmulhi
+Robert;Leubner;Master student Industrial Management @TU Dresden | Working student @Infineon Technologies Dresden GmbH & Co. KG;N/A;Dresden;https://www.linkedin.com/in/robert-leubner
+Martin;Laidma;Senior Software Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/martin-laidma
+Batool;Zehra;SAP Basis Administrator at Infineon Technologies AG;N/A;Neubiberg;https://www.linkedin.com/in/batool-zehra-5450945a
+Amir Al;Kassou;System Application Engineer;N/A;Germany;https://www.linkedin.com/in/amir-al-kassou-b06025167
+Zoi;Arampatzi;Working Student at Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/zoi-arampatzi-2a597821a
+Ignacio Camps;Bas;Business Demand Planner at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/ignacio-camps-bas
+Bodo;Hoppe;Defining the verification architecture for future microcontrollers.;N/A;Neubiberg;https://www.linkedin.com/in/bodo-hoppe-0a2183a
+Radovan;Vuletic;System Application Engineer Automotive for (H)EV Systems;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/radovan-vuleti%C4%87-b605601
+Miriam;Gleis;International Business Graduate;N/A;Regensburg;https://www.linkedin.com/in/miriam-gleis
+Dominik;Simon;System Architect;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dominik-simon-ab75b811b
+Anand;Prakash;Senior Staff Engineer - Firmware;N/A;Augsburg;https://www.linkedin.com/in/anand-prakash-93470721
+Florian;Roob;Werkstudent bei Infineon Technologies;N/A;Greater Dresden Area;https://www.linkedin.com/in/florian-roob-2b100a218
+Uygar Can;Senturk;Marketing Coordination & Optimization | Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/uygar-can-senturk
+Aikaterini;Kalaitzopoulou;Staff Engineer Verification Design and Methodology-Flow Engineer at Infineon Technologies | ex Cadence DS;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/aikaterini-kalaitzopoulou-96629221
+Konrad;Schraml;Director Chip Development bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/konrad-schraml-033783270
+Silvio;Antretter;IT Senior Staff Business Analyst for Collaboration Solutions bei Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/silvio-antretter-683303157
+Stefan;Hanafiah;Power Electronics Engineer;N/A;Munich;https://www.linkedin.com/in/stefanhanafiah
+Tiep;Ngo;DFT Engineer;N/A;Vietnam;https://www.linkedin.com/in/tiep-ngo-125a08147
+Peter;Bach;Passionate about people & technology inspired by a great team shaping the future of automotive;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/peter-bach-ba648714
+Mohamed;Hussein;Senior Physical Design Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/mohamedhussein283
+Tamas;Kocsis;Supply Chain & Ramp Up Manager bei Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/tamas-kocsis-10b17b146
+Ram;Ramakrishnan;Head of Production Management for RF & Sensors;N/A;Neubiberg;https://www.linkedin.com/in/ramramakrishn
+Thomas;Stoek;Former Lead Principal Engineer Package Concept;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/thomas-stoek-buxtehude
+Joyce;Chabert;Global Application Manager - Vehicle Automation & Chassis Segment;N/A;Munich;https://www.linkedin.com/in/joycechabert
+Julian;Marx;Intercompany Shipment bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/julian-marx-a65179114
+Andreas;Froschermeier;Senior Staff Specialist Site Planning @ Infineon Technologies;N/A;Abensberg;https://www.linkedin.com/in/andreas-froschermeier-a468b01b8
+Annalisa;Cappellani;Director at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/annalisa-cappellani-6114173a
+Anna Katharina;Kohler;Project management specialist with a background in consulting business and IT;N/A;Unterhaching;https://www.linkedin.com/in/anna-katharina-kohler-894bb3193
+Erich;Brutscher;Freigestelltes Betriebsratsmitglied bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/erich-brutscher-b7b65b74
+Adrian;Lis;Lead Principal;N/A;Germany;https://www.linkedin.com/in/adrian-lis-a072b8136
+HARIPRASAD;P;Senior Staff Engineer at Infineon Technologies;N/A;Unterhaching;https://www.linkedin.com/in/hariprasad-p-452a6855
+Christine;Karlsson;IT Business Consultant - Demand and Supply Planning;N/A;Munich;https://www.linkedin.com/in/christine-karlsson-383902a7
+Alexander;Georg;Senior Executive Assistant for Automotive Smart Power @ Infineon Technologies AG;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/alexander-georg-b49a69170
+Christian;Broch;creative and inquisitive physicist with hands-on experience who loves solving problems.;N/A;Regensburg;https://www.linkedin.com/in/christian-broch
+Sven;Wassmann;Radar Application Engineer @ Infineon Technologies Austria;N/A;Darmstadt;https://www.linkedin.com/in/sven-wa%C3%9Fmann-306387217
+Lida;Kalogeropoulou;HR Digitalization-Change Communication & Enablement at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/lida-kalogeropoulou-6a23b991
+Benedikt;Bottenschein;M.Sc. Management @ WFI Ingolstadt II Working Student @ Infineon Technologies;N/A;Neuburg an der Donau;https://www.linkedin.com/in/benedikt-bottenschein-378b86239
+Dimitrios;Topaltzikis;Certified Project Manager @ Infineon Technologies AG | Si & SiC Discrete Product Development for e-Mobility | PhD;N/A;Munich;https://www.linkedin.com/in/topaltzikis
+Oezguen Kemal;Guenyeli;Software Developer;N/A;Germany;https://www.linkedin.com/in/%C3%B6zg%C3%BCn-kemal-g%C3%BCnyeli
+Rafik;Foad;Principal Engineer - Supply Chain Planning at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/rafikramzi
+Uwe;Wintrich;Equipment Engineer at Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/uwe-wintrich-ab2a05159
+Inderjeet;Rajput;MSCE @TUM | RF lab @Infineon;N/A;Munich;https://www.linkedin.com/in/inderjeet-rajput
+Emira;Dautbegovic;Director at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/emira-dautbegovic-20bb513
+Evi Christin;Linkerhaegner;Senior Account Manager at Infineon Technologies - Sales Automotive Central Europe;N/A;Munich;https://www.linkedin.com/in/evi-christin-linkerh%C3%A4gner-789a98b3
+Fei Li;IPMA-C(r);Software Project manager;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dr-fei-li-ipma-c%C2%AE-2b454969
+Benjamin;Stafford;Senior Reliability Engineer;N/A;Munich;https://www.linkedin.com/in/dr-ben-stafford
+Camille;Oddone;Project Manager - Procurement Systems;N/A;Munich;https://www.linkedin.com/in/camille-oddone
+Sameh;Snene;Application Engineer at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/sameh-snene-994387124
+Lars;Pietsch;Corporate Sustainability | Global Energy Management Coordinator at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/lars-pietsch
+Sebastian;Hempel;Equipment Engineer im Bereich Furnace (Ofentechnik);N/A;Dresden;https://www.linkedin.com/in/sebastian-hempel-0077a9130
+Torialay;Emamuddin;Ressource Planner @Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/torialay-emamuddin-773460100
+Fabio Roberto de;Simone;Semiconductors Enthusiast | Product Engineering | Production Management | Quality & Reliability Management | DRAM | Si & GaN | High Power Convertion;N/A;Munich;https://www.linkedin.com/in/fabio-roberto-de-simone-engi
+Anna-Maria;Brandl;Business Demand Planner bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/anna-maria-brandl-226a2312
+Marko Gecic;PhD;Principal Engineer at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/marko-geci%C4%87-phd-5807775b
+Fabian;Prestin;Senior Manager / Business Consultant (IT) - Integrated Business Planning at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/fabian-prestin-72b494232
+Husam;Mohamed;Student at Technische Universitaet Dresden;N/A;Dresden;https://www.linkedin.com/in/husam-mohamed-325a88271
+Tom;Peterhaensel;Staff Engineer Technology Development bei Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/tom-peterh%C3%A4nsel
+Jennifer;Pieschner;Ausbildungs- und Einarbeitungsbeauftragte WET bei Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/jennifer-pieschner-9940a0138
+Renish;P;Field Application Engineer at Infineon;N/A;Munich;https://www.linkedin.com/in/renishposhiya
+Kawser;Amir;Customer Relationship Management- SMO @Infineon || Double Master's || MSc Management @TUM School of Management || MSc & BSc in Engineering @NSU || Ex-BRAC;N/A;Munich;https://www.linkedin.com/in/kawseramir
+Dmitry;Kerbelev;IT Solution Owner and Data Analytics Enthusiast;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dmitry-kerbelev-xy
+Claudio;D.;Fehleranalyse-Ingenieur bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/claudio-d-91660917a
+Thomas;Kern;Distinguished Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/thomas-kern-4996b3
+Marina;Walig;Customs Specialist bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/marina-walig-2b30b0298
+Lei;Liao;Lead Principal Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/dr-lei-liao-0198022a
+Michael;Ruprecht;Head of Product Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/michael-ruprecht-335a63b
+Annika;Kempf;Master student in Supply Chain Management;N/A;Stuttgart;https://www.linkedin.com/in/annika-kempf-5aa5321a9
+Christian L.;Weindl;Senior Engineer Reliability;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/christianlweindl
+Kamalendu;Nayek;Senior Engineer Data and Analytics at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/kamalendu-nayek
+Lothar;Brencher;Technical expert bei Infineon Technologies;N/A;Greater Dresden Area;https://www.linkedin.com/in/lothar-brencher-0592a937
+Nina;Paksashvili;Senior Analyst Financial Controlling R&D;N/A;Munich;https://www.linkedin.com/in/ninapaksashvili
+Stephan;Pindl;Director Competitive Technology & Innovation @ Infineon Technologies Regensburg;N/A;Ergoldsbach;https://www.linkedin.com/in/stephan-pindl-04065510b
+Andreas;Sablowski;Angestellter bei Infineon Technologies;N/A;Warstein;https://www.linkedin.com/in/andreas-sablowski-5610402a0
+Kourosh;Firouz;Project Manager at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/kouroshfirouz
+Stefan;Jost;Senior Director - Head of R&D MEMS Sensors bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dr-stefan-jost-84626b1a0
+daniel;soosay;Senior Quality Manager at Infineon Technologies Munich;N/A;Bavaria, Germany;https://www.linkedin.com/in/danielsoosay
+Longli;Yu;Lead Principal Component Architect at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/longli-yu-02465117
+Francesco;Longo;Senior Manager | Functional Safety Quality Management;N/A;Munich;https://www.linkedin.com/in/longofrancesco
+Jens;Rothenburger;Senior Supervisor Manufacturing Implantation bei Infineon Technologies;N/A;Greater Dresden Area;https://www.linkedin.com/in/jens-rothenburger-2a425783
+Areg;Ghazaryan;Device Development Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/areg-ghazaryan-05811216
+Ronald;Nerlich;Principal Engineer Digital Design at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/ronald-nerlich
+Stefan Di;Betta;Customer Logistics Manager bei Infineon Technologies;N/A;Mühlacker;https://www.linkedin.com/in/stefan-di-betta-8b95171b4
+Abdelhakim Ben;Omar;Field Application Engineer at Infineon Technologies;N/A;Frankfurt;https://www.linkedin.com/in/abdelhakim-ben-omar-70870a36
+Andreas;Pach;Senior Staff Engineer Equipment bei Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/andreaspach
+mahmut;irtem;Infineon Technologies sirketinde Business Analyst IT Procurement - Supplier Master Data;N/A;Germany;https://www.linkedin.com/in/mahmut-irtem-a2774051
+Julian;Moser;Quality Manager @ Infineon;N/A;Brenken;https://www.linkedin.com/in/julian-moser-319502278
+Catharina;Franz;Marketing Professional | B2B & Channel;N/A;Bavaria, Germany;https://www.linkedin.com/in/catharinafranz
+Thorsten;Sandrock;Spezialist Zoll bei Infineon Technologies;N/A;Babenhausen;https://www.linkedin.com/in/thorsten-sandrock-0514988b
+Michael;Pesch;Account-Manager bei Infineon Technologies AG;N/A;Stuttgart;https://www.linkedin.com/in/michael-pesch-39074b8a
+Florian;Lahmer;Reliability Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/florian-lahmer-273369114
+Munish;Mahajan;Director Finance Business Partner at Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/munishmahajan1
+Okan Kamil;SEN;Infineon Technologies sirketinde Application Engineer;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/okan-kamil-%C5%9Fen-a8a42975
+Maximilian;Fuhr;Senior Reliability Engineer @ Infineon Technologies AG;N/A;Garching;https://www.linkedin.com/in/maximilian-fuhr-43b362254
+Roman;Fabrik;Student at DHBW Stuttgart/Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/roman-fabrik-03a6b9306
+Edwar;Xie;Fehleranalyse-Ingenieur bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/edwar-xie
+Timo;Rottbauer;In Ausbildung/Studium: Technische Universitaet Muenchen;N/A;Munich;https://www.linkedin.com/in/timo-rottbauer-06b838303
+Kristian;Kollerup;Kontorpraktikant hos Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/kristian-kollerup-a91935314
+Klaus;Harrar;Prozessingenieur bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/klaus-harrar-601381309
+Frank;Lehmann;Projektingenieur bei Infineon Technologies;N/A;Meissen;https://www.linkedin.com/in/frank-lehmann-86459430a
+Jenny;Bartholomaeus;Senior Staff Specialist Productivity Improvement bei Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/jenny-bartholom%C3%A4us-5224622a8
+Harshitha;Sriramulu;Master's Student in Nanoelectronic Systems at Technische Universitaet Dresden;N/A;Dresden;https://www.linkedin.com/in/harshitha-naidu
+Neeraj;Vashisht;Specialist Customer Logistics | Master's in Management;N/A;Munich;https://www.linkedin.com/in/neeraj-vashisht-170287117
+Tania;Joseph;Project Management @ Infineon Technologies | M.Sc in Management @ TUM;N/A;Munich;https://www.linkedin.com/in/taniajoseph
+Shashi Kumar Kempapura;Srinivasa;Machine Learning Engineer;N/A;Regensburg;https://www.linkedin.com/in/shashi-kumar-kempapura-srinivasa-78a60193
+Hung-Yu;Lin;Senior Director Application Marketing and Management and Product Management Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/hung-yu-lin-36115473
+Mounika;Vaddeboina;Doctoral Candidate at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/mounika-vaddeboina-a77b88156
+Jana;H.;Global Product Manager @ Infineon;N/A;Munich;https://www.linkedin.com/in/jhhong4172
+Sreelakshmi P;G;Physical Design Implementation @Infineon;N/A;Neubiberg;https://www.linkedin.com/in/sreelakshmi-p-g-5495a2116
+Lisa;Schloder;Lead HR Business Partner bei Infineon #PeopleCreateValue;N/A;Germany;https://www.linkedin.com/in/lisa-schloder-7663b8125
+Avi;Debnath;Analog Verification Methodology || Custom Analog Design Methodology || Analog/RF Design;N/A;Dresden;https://www.linkedin.com/in/avi-debnath
+Nalisha Sachira;Liyanage;Master Student of Power Engineering @TUM | Working Student @ Infineon;N/A;Munich;https://www.linkedin.com/in/nalisha001
+Andreas;Krammer;Tech-Copywriting | B.Sc. BAC+3 B.A. | IT Solution Owner at Infineon Technologies AG (full-time) | M.Sc. Candidate @ FernUniversitaet Hagen;N/A;Munich;https://www.linkedin.com/in/andreas-krammer
+Aravind Vadakkekoithuruthil;Pushpahasan;Engineer Electrical Simulation at Infineon;N/A;Chemnitz;https://www.linkedin.com/in/aravind-vadakkekoithuruthil-pushpahasan-a964863b
+Zixu;Wang;Ph.D. Student;N/A;Germany;https://www.linkedin.com/in/wang-zixu
+Veronika;Wirth;Director High Potential Management bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/veronika-wirth-95b52a184
+Vysakh;Baiju;Master's student at Paderborn University| Electrical and Electronics Engineer | Stock Market Analyst | Co-Founder at Sierra Vogue;N/A;Paderborn;https://www.linkedin.com/in/vysakhbaiju
+Igor;Radelytskyi;Senior Specialist Quality Manager;N/A;Garching;https://www.linkedin.com/in/igor-radelytskyi-b89272103
+Angeswaran;Thangaswamy;Principal Engineer Automotive Software at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/angeswaran-thangaswamy-40836a21
+Klaus;Aufinger;Expert Modeling/Characterization RF Devices at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/klaus-aufinger-70480243
+Sergio;Mansueto;R&D Director at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/smansueto
+Amer Kumar;Maheshwari;Senior System Application Engineer | Automotive | Embedded Systems | TUM MSPE | MUET |;N/A;Munich;https://www.linkedin.com/in/amer-kumar-maheshwari-7742a184
+Ecem Nur;Karagoez;M. Sc. Management & Technology @TUM | Working Student @Infineon;N/A;Germany;https://www.linkedin.com/in/ecemnurkaragoz
+Aruna;Chandramohan;CAD Director at Infineon Technologies;N/A;Unterhaching;https://www.linkedin.com/in/aruna-chandramohan-147409112
+Christoph;Schoenhuber;Senior Director | Head of Product Development bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/christoph-sch%C3%B6nhuber-983562110
+Chintan;Shah;Senior Specialist R&D Excellence Project Office | Infineon Technologies | TUM School of Management;N/A;Munich;https://www.linkedin.com/in/chintan-shah0311
+Fares Ben;Jazia;Communications & AI Engineer | Working Student at Infineon Technologies AG. | Master Student at TUM;N/A;Munich;https://www.linkedin.com/in/fares-ben-jazia-233131203
+Prawinn Kumar;Rangasamy;Global Product & Application Manager at Infineon Technologies | TUM MiM;N/A;Munich;https://www.linkedin.com/in/prawinnkumar-rangasamy
+Axelle;Arnaud;Supply Chain Ramp-Up Manager;N/A;Munich;https://www.linkedin.com/in/axelle-arnaud-687b6915a
+Lena;Knoedler;Vice President Global Head of Organization Effectiveness;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/lena-kn%C3%B6dler-60b9263b
+Sandeep Krishna Senthil;Kumar;Simulation Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/sandeep-krishna-senthil-kumar
+sweta;sharma;Senior Engineer Complexity Management bei Infineon Technologies;N/A;Warstein;https://www.linkedin.com/in/swetaa2316
+Paul;Halle;Senior IT Manager - Project Portfolio & Roadmap Management Solutions at Infineon;N/A;Munich;https://www.linkedin.com/in/paulhalle
+Verena;Feldmann;Sample Logistics and Sample Fulfillment;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/verena-feldmann-88102981
+Angelos;Fotkatzik;Electrical and Computer Engineering student @ Aristotle University of Thessaloniki (AUTH) & Intern Test Development Engineer @ Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/angelos-fotkatzik-5b0b73190
+Roshan;Raju;Engineer;N/A;Regensburg;https://www.linkedin.com/in/roshan-raju6838
+Aleena;Varghese;Physical Verification Methodology | Physical Design | Static Timing Analysis;N/A;Munich;https://www.linkedin.com/in/aleena-varghese
+Berat Ufuk;Biber;Working Student at Infineon Technologies | M.Sc. Student at Technical University of Munich;N/A;Munich;https://www.linkedin.com/in/berat-ufuk-biber
+Yuyun;Wang;Strategy Intern @Infineon | M.Sc. in Management @TUM;N/A;Munich;https://www.linkedin.com/in/yuyun-wang-17a23b237
+Saumitra;Chafekar;Team Lead and Product Owner at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/saumitrachafekar
+Victoria;Unrau;Senior Manager HR Projects at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/victoriagebhardt
+Ugur;Cakir;Master's Student at TUM & Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/cakirugur
+Simon;Dorner;M.Sc. Business Administration @ LMU;N/A;Germany;https://www.linkedin.com/in/simon-dorner-563b15189
+Roberta;Burger;Lead Principal Engineer Head of AMS Verification Team - INSEAD TechStar 2.0;N/A;Ottobrunn;https://www.linkedin.com/in/roberta-burger-36450313a
+Ye;Liang;Softwareingenieurin;N/A;Munich;https://www.linkedin.com/in/yeliangqingdao
+Julia;Flammersberger;Senior Specialist Emerging Talent Acquisition bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/julia-flammersberger-74276b20a
+Maddalena;Festa;Senior Quality Manager driving sustainable improvements in Automotive Quality Management;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/maddalena-festa-03557587
+Guillermo Javier Iglesias;Ahualli;Product Definition Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/guillermo-iglesias-ahualli
+Zeynep;Zor;Working Student at Infineon | MA English Philology at LMU;N/A;Munich;https://www.linkedin.com/in/zeynep-zor-94225a1b3
+Sophie;Hille;Working Student @Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/sophie-hille-b48033226
+Nicolai;F.;Quality Manager at Infineon;N/A;Munich;https://www.linkedin.com/in/nicolai-f-7a186193
+Raneem;Al-Zoubi;M.Sc. Energie- und Prozesstechnik @ TUM Werkstudentin bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/raneem-al-zoubi-998171226
+Carolin;Fischer;Sekretaerin bei Infineon Technologies AG;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/carolin-fischer-5aa93a11
+Benedikt;Neumair;Senior Specialist Component Verification;N/A;Unterschleißheim;https://www.linkedin.com/in/benedikt-neumair-8a58151b0
+Christoph;Ziegler;Staff Engineer Performance Optimization;N/A;Regensburg;https://www.linkedin.com/in/zieglerchristoph
+Alessandro;Urso;Staff Design Engineer at Infineon;N/A;Munich;https://www.linkedin.com/in/alessandro-urso-1308469b
+Ahmed;Shaaban;ML Researcher @Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/shaabanahmed
+Mert;Kilik;Metallurgical and Materials Engineer;N/A;Dresden;https://www.linkedin.com/in/mert-k%C4%B1l%C4%B1k-b10162b2
+Luka;Knettel;Bachelors of Management & Technology at TUM / Working Student in Finance & Controlling at Infineon;N/A;Munich;https://www.linkedin.com/in/luka-knettel-32a70622b
+Johannes;Seitz;Business Information Systems M.Sc.;N/A;Regensburg;https://www.linkedin.com/in/johannes-seitz-3310001a9
+Dr.-Ing. Nayyer Abbas;Zaidi;Engineering Consultant;N/A;Bavaria, Germany;https://www.linkedin.com/in/dr-ing-nayyer-abbas-zaidi-1a4a66155
+Andrea;Trunk;Physical Design;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/andrea-trunk-1a7008b
+Janina;Schumann;Senior Talent Acquisition Specialist @ Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/janina-schumann-86a7a614b
+Christof;Drilling;Applikationsingenieur bei Infineon Technologies;N/A;Greater Bielefeld Area;https://www.linkedin.com/in/christof-drilling-829732198
+Clemens;Muehlenhoff;Project Manager for R&D;N/A;Munich;https://www.linkedin.com/in/dr-clemens-m%C3%BChlenhoff-81192184
+Thomas;Wagner;Senior Application Manager bei Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/thomas-wagner-4b3b89131
+Melis;Cetinkaya;Working Student @ Infineon Technologies | Electrical Engineering Student @ TUM;N/A;Munich;https://www.linkedin.com/in/melis-cetinkaya-
+ChandraMohan;Seeniappan;Automotive Microcontroller Production Manager at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/chandramohan-seeniappan-2921a914
+Amina;Hamza;verification engineer;N/A;Tunisia;https://www.linkedin.com/in/amina-hamza-702135137
+Isolde;Koziol;Expert IP Administration;N/A;Bavaria, Germany;https://www.linkedin.com/in/isolde-koziol-40761515a
+Mazaruddin;Mohammed;Functional Safety Engineer;N/A;Munich;https://www.linkedin.com/in/mazaruddin-mohammed-46931980
+Ray Wang;Ph.D;Senior Manager | Head Production Management bei Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/raywangrui7
+Terence;M.;Digital Design Engineer at Infineon Technologies;N/A;United Kingdom;https://www.linkedin.com/in/terence-m-390a833
+Sujith;Ganesan;Senior Staff Engineer @ Infineon Technologies AG || ex-SEG || ex-Bosch || ex-Daimler || eMobility || Inverter || DCDC converter || On-board Charger || Battery Management System || Semiconductor Manufacturing;N/A;Munich;https://www.linkedin.com/in/sujith-ganesan-31627569
+Michael;Neumann;Assistent Engineer Thermal Processes;N/A;Greater Dresden Area;https://www.linkedin.com/in/michael-neumann-399242199
+Markus;Loessl;Instandhaltung;N/A;Regensburg;https://www.linkedin.com/in/markus-l%C3%B6%C3%9Fl-a75943221
+David;Slavic;Senior Manager for Discrete SiC GaN and MSP at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/david-slavic-9a9a1a182
+Edmund;Schmidt;--;N/A;Paderborn;https://www.linkedin.com/in/edmund-schmidt-164412241
+Alexander;Schmid;Passionate about the Digital Transformation of Electronics;N/A;Regensburg;https://www.linkedin.com/in/alexander-thomas-schmid
+Andre;Kaimann;Project Lead Infineon;N/A;Bavaria, Germany;https://www.linkedin.com/in/andre-kaimann-012625134
+Mustafa;Guerlek;Senior Specialist Requirements & Change Management;N/A;Germany;https://www.linkedin.com/in/mustafa-g%C3%BCrlek-142505192
+Wolfgang;Kraetschmer;Manager Production Management bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dr-wolfgang-kr%C3%A4tschmer-38535686
+Marco;Fuchs;Prozessingenieur bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/marco-fuchs-5029522a0
+Tobias;H.;Application Engineer @ Infineon;N/A;Munich;https://www.linkedin.com/in/tobias-h-7815a4228
+Leon;Habermaier;B.Sc. Management & Technology @ TUM // Supply Chain Excellence @ Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/leon-habermaier-742434209
+Hussein;Genena;M.Sc. Elektrotechnik und Informationstechnik - TUM | Infineon;N/A;Munich;https://www.linkedin.com/in/hussein-genena
+Sarim;Siddique;Embedded System Design Engineer | Embedded Software Developer | Automotive Application Software Engineer;N/A;Munich;https://www.linkedin.com/in/sarimsiddique
+Yegang;Sheng;Power Semiconductor | Electrified Powertain System | Thermal Management System | Vehicle Control Unit;N/A;Aachen;https://www.linkedin.com/in/yegang-sheng-728a88123
+Anand;Golla;Infineon | TUFast | TUM | Ex-Royal Enfield | KIIT'21;N/A;Munich;https://www.linkedin.com/in/anandgolla
+Martin;Holzner;Director Organization Design;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/martin-holzner-151563a1
+Dorina;Podpinka;Master Student at Macromedia Hochschule;N/A;Munich;https://www.linkedin.com/in/dorina-podpinka-8416ab19b
+Edgar K.;Schuller;Specialist Account Management at Infineon Technologies;N/A;Erlangen;https://www.linkedin.com/in/edgar-k-schuller-47a080258
+Heike;Schwager;Senior Director Automotive Radar Development;N/A;Germany;https://www.linkedin.com/in/heike-schwager-49036366
+Ansgar;Bambynek;Functional Safety Architect;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/ansgar-bambynek-21247b6
+Dennis;Heinz;Electronics engineer at Infineon Technologies AG;N/A;Regensburg;https://www.linkedin.com/in/dennis-heinz-6aa98b269
+Bernhard G.;Drummer;Director bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/bernhard-g-drummer-6501aa1a
+Uwe;Mueller;CAD Specialist Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/uwe-m%C3%BCller-6a783ba
+Carla;Pernpeintner;Failure Analysis Engineer bei Infineon Technologies;N/A;Grafing bei München;https://www.linkedin.com/in/dr-carla-pernpeintner-3b9824121
+Andreas;Mueller-Hipper;Projektmanager bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/andreas-m%C3%BCller-hipper-60a9b815b
+Andre;Kalio;Senior Project Manager Automotive High Power Discrete Devices for Electromobility;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/andr%C3%A9-kalio-438a57
+Ronan;McAlister;Senior Customer Logistics Manager @ Infineon Technologies | Supply Chain Management;N/A;Munich;https://www.linkedin.com/in/ronan-mcalister-021a97159
+Lars;Steinke;Director Product Marketing at Infineon Technologies driving xEV mobility;N/A;Neubiberg;https://www.linkedin.com/in/dr-lars-steinke-49a3b4140
+Franz;Hielscher;Studium Technische Universitaet Dresden;N/A;Greater Dresden Area;https://www.linkedin.com/in/franz-hielscher-4b6089176
+Konrad;Kapser;Application Engineer Magnetic Sensors;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/konrad-kapser-5b39a245
+Christoph;Rindfleisch;Staff Engineer Analog Mixed-Signal Design Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/christoph-rindfleisch
+Mehr;Aleem;Master in Management Student at TUM School of Management;N/A;Munich;https://www.linkedin.com/in/mehraleem
+Rashid;Malik;Development Engineer bei Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/rashid-malik-487b6918
+Alice Aboagyewaa;Apau;Analyst Financial Controlling @ Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/aliceapau
+Alina;F.;Gen Z Sales Manager @ ARNO;N/A;Stuttgart Region;https://www.linkedin.com/in/alina-fickeisen
+Shreshth;Khosla;Student at Hochschule Rhein Waal;N/A;Cleves;https://www.linkedin.com/in/shreshth-khosla-807589242
+Marco De;Maina;Electronic Engineer;N/A;Munich;https://www.linkedin.com/in/marco-de-maina
+Erik;Mohwinkel;Werksstudent HR Infineon Technologies AG;N/A;Dresden;https://www.linkedin.com/in/erik-mohwinkel-475714233
+Corina;Bauer;Payroll Specialist at Infineon Technologies;N/A;Roding;https://www.linkedin.com/in/corina-bauer-41a497203
+Mahendra;Bhadranawar;DFT Engineer at Infineon Technologies | Work Package Lead | Implementing SCAN MBIST & LBIST solutions for Consumer & Automative products | Yield Analysis & Test Time Reduction | 10+ Years of Expertise;N/A;Unterhaching;https://www.linkedin.com/in/mahendrabhadranawar
+Abhiram;Kolluri;Senior Engineer at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/abhiram-kolluri-a2686875
+Mohamed Mourad;Bouslama;Embedded software engineer;N/A;Germany;https://www.linkedin.com/in/mohamed-mourad-bouslama-33342aa8
+Ekaterina;Abramenko;Senior Manager @ Infineon | Strategy and Operations;N/A;Munich;https://www.linkedin.com/in/ekaterina-abramenko-65679295
+Siddhartha;Swarnakar;Principal Engineer - Technical lead Functional Verification;N/A;Munich;https://www.linkedin.com/in/siddhartha-swarnakar-777b2413
+Franklin;O.;Learning is a continuous process.;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/franklin-omeili
+Kiko;Schlipf-Ishii;Marketing & Communication for Automotive MCUs at Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/kiko-schlipf-ishii-489211206
+Clarisse;Brehier;Environment energy and sustainability engineer;N/A;Munich;https://www.linkedin.com/in/clarisse-brehier-78699ba9
+Vinzenz;Angerer;Factory Integration Engineer @ Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/vinzenzangerer
+Felix;Scharpf;Process Engineer - Automotive power modules @Infineon Technologies;N/A;Nuremberg;https://www.linkedin.com/in/felix-scharpf-799947244
+Sujitkumar;Roy;Project Director at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/sujitkumar-roy-5963219
+Samir;Bhagat;| Linux Device Driver | Linux System programming | BSP | Firmware Developer | Embedded Systems | Industrial Automation | Hardware Security Module;N/A;Frankfurt;https://www.linkedin.com/in/samir-bhagat-6112b333
+Manfred;Zimmermann;Distinguished Engineer Product Platform Architecture Automotive Microcontroller bei Infineon Technologies;N/A;Sauerlach;https://www.linkedin.com/in/manfred-zimmermann-547a444b
+Rommel;Manalo;Package Concept Engineer at Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/rommel-manalo-9a393414
+Tizian;Mezger;Supply Chain Specialist bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/tizian-mezger-15529a152
+Kanhaiyalal;Mantri;Emulation FPGA Prototyping SoC/ASIC Verification;N/A;Langen;https://www.linkedin.com/in/kanhaiyamantri
+Bogdan Ioan;Incau;Test Engineer at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/bogdan-ioan-incau-53b98873
+Guillaume;Dumas;Principal Product Definition Engineer - Environmental Sensing;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/guillaume-dumas-6b296578
+Amir;Kashani;-;N/A;Germany;https://www.linkedin.com/in/amir-kashani-a7444b95
+Serhat;Bay;Infineon Technologies AG | TU Dortmund;N/A;Meschede;https://www.linkedin.com/in/serhat-bay-0790a5221
+Esra;Belgin;Principal Concept Engineer at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/esra-belgin-69178a140
+Stephanos;Kouris;Product management and business development;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/stephenkouris
+Kamal;Kishore;Director at Infineon Technologies AG Munich;N/A;Germany;https://www.linkedin.com/in/kamal-kishore-35018b16
+Kenny;Gan;Director at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/kenny-gan-05a26a47
+Stephan M.;Rieger;Senior Global Product Manager at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/stephanrieger
+Christian;Keller;Product Architect;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/christian-keller-231898
+Elisabeth;Weikmann;Senior Director Project Management bei Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/elisabeth-weikmann-3a376711
+Stefan;Rueping;Distinguished Engineer Security Chip Architectures at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/stefan-rueping-a8a132
+Patrick;Hettler;--;N/A;Dresden;https://www.linkedin.com/in/patrick-hettler-807b991b5
+Jens;Rosenbusch;Safe secure and available System on Chip architecture at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/jens-rosenbusch-33665084
+Raja;Bula;Senior Manager Product and Application Marketing at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/rajababu
+Mathias;Marschall;Director at Infineon;N/A;Munich;https://www.linkedin.com/in/dr-mathias-marschall-a5b589194
+Stefan;Glaser;Expert Cyber Security bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/stefan-glaser-700093181
+Juan Francisco de los Santos;Martin;Implantation Technician;N/A;Dresden;https://www.linkedin.com/in/juan-francisco-de-los-santos-mart%C3%ADn-b03927214
+David;Kaiser;Senior Specialist Warehouse and Transit bei Infineon Technologies;N/A;Senftenberg;https://www.linkedin.com/in/david-kaiser-8b6653290
+Lars Tonnes;Jakobsen;Lead Principal Engineer - Datacenter & Computing;N/A;Munich;https://www.linkedin.com/in/lars-toennes-jakobsen-b44594
+Matthias;M.;Senior Project Leader bei Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/matthias-m-63976612
+Volker;Zips;Accountant bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/volker-zips-18a9a9101
+Markus;B.;Technical Marketing - Product Definition Engineer;N/A;Bavaria, Germany;https://www.linkedin.com/in/markus-bader
+Fabian;Linkerhaegner;Field Application Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/fabian-linkerh%C3%A4gner-a68917287
+Dr medic Jay;Thanki;Facharzt fuer Inneremedizin/Weiterbildung in der Betriebsmedizin;N/A;Mülheim an der Ruhr;https://www.linkedin.com/in/dr-medic-jay-thanki-741526224
+Jannik;Henser;Ramp-Up-Manager bei Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/jannik-kowatz
+Petra;Handrick-Morgenstern;Senior Staff Specialist FM Direct Production Support;N/A;Pirna;https://www.linkedin.com/in/petra-handrick-morgenstern-362038156
+Lars;Frey;Account Manager @Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/lars-frey-955a9b1b0
+Christoph;Dietzinger;Project Director Infineon Technologies GIP;N/A;Neubiberg;https://www.linkedin.com/in/dr-christoph-dietzinger-7b9324102
+Christina;Zoth;Ingenieur fuer Technologieentwickung bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/christina-zoth-46934bb0
+S.B.;Tauseef;Staff Engineer at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/s-b-tauseef
+Oded;Ofer;Foundry Selection Manager @ Infineon Technologies.;N/A;Greater Dresden Area;https://www.linkedin.com/in/oded-ofer-4b3a0220
+Sebastian;Kremp;Director Automotive High Voltage bei Infineon Technologies;N/A;Warstein;https://www.linkedin.com/in/sebastian-kremp-69a000a1
+Florian;Reindl;Software Engineer bei Infineon;N/A;Regensburg;https://www.linkedin.com/in/florian-reindl
+Joachim;Patzer;Principal Engineer Process Integration Dresden;N/A;Greater Dresden Area;https://www.linkedin.com/in/joachim-patzer-a0602610
+Tobias;Zotz;Software Engineer @ Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/tobias-zotz-1a1351247
+Mostafa;Eissa;Staff Engineer at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/mostafa-m-eissa
+Sophia;Lechner;Senior Specialist Communication;N/A;Germany;https://www.linkedin.com/in/sophia-lechner-87b34724a
+Marilena;Leidmann;Digital Marketing Communications Manager bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/marilena-leidmann-952300311
+Lea;Ederer;Engineer fuer Materialbedarfsplanung und Controlling;N/A;Germany;https://www.linkedin.com/in/lea-ederer-823312309
+Nadine;Tillner;Innovation Managerin bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/nadine-tillner-9843312b7
+Corinna;Voss;Senior Manager Product Management bei Infineon Technologies;N/A;Lippstadt;https://www.linkedin.com/in/corinna-voss-938626311
+Jee Hyung;Kim;Supply chain specialist with machine learning and AI knowledge;N/A;Munich;https://www.linkedin.com/in/jee-hyung-kim-93a76b179
+Zixuan;Zhang;Physical Design Intern at Infineon | Student at Technical University of Munich;N/A;Germany;https://www.linkedin.com/in/zixuan-zhang-651355201
+Markus;Kurzbuch;Dual Student in Industrial Business Management @infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/markus-kurzbuch-799683212
+Jacob;Mueller;International Graduate Program @ Infineon | Mannheim Graduate;N/A;Munich;https://www.linkedin.com/in/jacob-m%C3%BCller-233bb9164
+Sophie;Breunig;Global Talent Marketing @ Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/sophie-breunig-57b053197
+Faiza;Komal;Automotive Low Voltage MOSFET Product Manager at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/faiza-komal-b358b718b
+Julius;Ott;Doctoral Candidate @ Infineon Technologies | Teaching Assistant @TUM;N/A;Munich;https://www.linkedin.com/in/julius-ott-a495b3162
+Markus;Georg;Student employee at Infineon Technologies with analytical skills and a focus on innovation;N/A;Munich;https://www.linkedin.com/in/markus-georg-395b94257
+Seda;Yavuz;Data Product Owner at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/seda-yavuz-9b134ab5
+Alexander;Rath;Senior Director Physical Verification & PDK Solutions at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/alexander-rath-70a259b3
+Arslan;Thobani;TUM Informatics | Infineon | BMW | PFG;N/A;Munich;https://www.linkedin.com/in/arslanthobani
+Sai;Chethana;MSCE - Technical University of Munich;N/A;Munich;https://www.linkedin.com/in/sai-chethana
+Florian;Schillinger;HR Business Partner at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/florian-schillinger-009570185
+Yasin;Arslan;M.Sc in Applied and Engineering Physics;N/A;Munich;https://www.linkedin.com/in/yasin-arslann
+Marcus;Schlenker;Head of IT Contract and Vendor Management;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/marcus-schlenker-7330966
+Waleed Sattar;Khan;Staff Software Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/waleed-sattar-khan
+Eva;Neumayr;Duale Studentin bei Infineon Technologies AG | B. Sc. Wirtschaftsinformatik mit Schwerpunkt Application Management;N/A;Frasdorf;https://www.linkedin.com/in/eva-neumayr-87107a281
+Anush;Shankar;DevOps Consultant @ Infineon Technologies | MSc Computer Science @ Universitaet Paderborn | AWS Terraform Kubernetes CI/CD;N/A;Augsburg;https://www.linkedin.com/in/anush-shankar
+Boris;N.;Data Protection Expert - Privacy Expert - Business Lawyer;N/A;Brunnthal;https://www.linkedin.com/in/boris-n-801ba3145
+Bharvi;Mevada;Working Student at Infineon || MSc in Electronics design & technology || University of Siegen || 2 years of experience as Hardware Engineer;N/A;Siegen;https://www.linkedin.com/in/bharvi-mevada-a587ba180
+Luis Holm de;Almeida;Head of Recruiting Europe at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/almeida-luis
+Susanne;Cordio;Director Transit Management bei Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/susanne-cordio-bb1315201
+Tom Richard;Vargis;Process Engineer bei Infineon Technologies| Machine Learning;N/A;Germany;https://www.linkedin.com/in/tom2f2
+Thomas;Messerle;Senior Vice President bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/messerle
+Mohamed;Hamouda;"Communication is key" | Project Director | IPMA-C Certified;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/mohamed-hamouda-a9162517
+Koushik;Sasmal;Senior Staff Engineer - IGBT Application and Development at Infineon Technologies;N/A;Ruhr Region;https://www.linkedin.com/in/koushik-sasmal-21b99278
+Simon;Koeglmeier;MBA Staff Engineer IT Software Development Solutions;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/simon-koeglmeier-56a8b3165
+Prajeesh Sivaprasadan;PMP;Senior Manager - Product Development at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/prajeeshsivaprasadan
+Ellis;Lee;Working Student @Infineon Technologies | Master Student @ISM;N/A;Munich;https://www.linkedin.com/in/ellislee0817
+Georg;Rankl;Principal Engineer Security Software bei Infineon Technologies;N/A;Augsburg;https://www.linkedin.com/in/georg-rankl-b159841
+Ludwig;Kaltenberger;Arbeits- Brand- und Umweltschutz;N/A;Haar;https://www.linkedin.com/in/ludwig-kaltenberger-1bab35159
+Sabine;Kirsch;Senior Vice President Audit Risk Management and Internal Control bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/sabine-kirsch-1571591
+Thomas;Mitnacht;Head of Automotive Smart Power Go2Market Tools;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/mitnacht
+Mohammed;Bhanpurawala;Master's Student @ THI | Working Student @ Infineon Technologies;N/A;Ingolstadt;https://www.linkedin.com/in/mohammed-bhanpurawala-4068911aa
+Jadranka;Stamenkovic;Idea Manager bei Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/jadranka-stamenkovic-922998149
+Astrid;Senninger;Head of Corporate Regulations Management bei Infineon Technologies;N/A;N/A;https://www.linkedin.com/in/astrid-senninger-74b33a252
+Cecilia;Carbonelli;Senior Principal - System and Algorithm Architect bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/cecilia-carbonelli-a83007b
+Safa;Sadiq;Working Student Data Analytics and Digitization @ Infineon | MSc Data Engineering and Analytics @ TUM | BSc Computer Science @ NUST;N/A;Munich;https://www.linkedin.com/in/safa-sadiq-9844bb1aa
+Jessica;Giovagnola;Doctoral Student at Infineon Technologies | Politecnico di Milano | Shanghai Jiaotong University;N/A;Munich;https://www.linkedin.com/in/jessica-giovagnola-31b29314b
+Theresa;Reiter;Senior Production Engineer;N/A;Germany;https://www.linkedin.com/in/theresa-reiter-7988bb1ba
+Chaitanya;Kulkarni;Failure analysis engineer at Infineon AG;N/A;Munich;https://www.linkedin.com/in/chaitanya-kulkarni-b5612075
+Xifang;Liao;Process engineer for soldering at Infineon Technologies AG;N/A;Soest;https://www.linkedin.com/in/xifang-liao-b7b62918b
+Yu;Thiam;Supply Chain Planner;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/yu-thiam-24701b11a
+Blend;Shala;From product to solution.;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/blend-shala-057b3a172
+Frederic;Demmerle;Senior Manager @ Infineon Technologies | Dr.-Ing Electrical Engineering;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/fredericdemmerle
+Sebastian;Kiesel;Analog Design Engineer bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/sebastian-kiesel-204241170
+Julia;Grosser;Director Portfolio Management;N/A;Regensburg;https://www.linkedin.com/in/julia-grosser-7646a9133
+Christian;Argyo;Failure Analysis Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/christian-argyo-8273b4a0
+Markus;Bichl;Application Lead Radar Microcontrollers bei Infineon Technologies;N/A;Feldkirchen-Westerham;https://www.linkedin.com/in/markus-bichl-39a753135
+Kaan;Ilhan;Technical University of Munich egitim kurumunda oegrenci;N/A;Munich;https://www.linkedin.com/in/kaan-ilhan-28b313249
+Chandra;Shekar;Senior Quality Manager Quality Contract Concepts;N/A;Neubiberg;https://www.linkedin.com/in/chandra-shekar-7215775a
+Mingchun;Tang;Lead Principal Engineer: Device Characterization and Modeling at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/mingchun-tang-78248322
+Markus;Preis;Process Engineer at Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/markus-preis
+Daniel;Ploeger;Senior Staff Process Engineer;N/A;Warstein;https://www.linkedin.com/in/daniel-pl%C3%B6ger-90476325b
+Leon;Saegling;Student HTW Dresden | Mechatronik | Robotik;N/A;Dresden;https://www.linkedin.com/in/leon-s%C3%A4gling-a3195620a
+Richard;Buchenberger;Director Export Control Operations bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/richard-buchenberger-38320a2b0
+Nagamothu;Jyothirmai;MEMS Engineer;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/nagamothu-jyothirmai-b176a25b
+Josua;Sorg;Staff Engineer Ramp Up Equipment and Qualification @Infineon;N/A;Dresden;https://www.linkedin.com/in/josua-sorg-06b893113
+Karen;Marimon-Mellan;Specialist Internal Communications;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/karen-marimon-mellan-797497108
+Pankaj;Baghmar;Sr Staff Engineer @ Infineon Technologies| Synthesis to GDS PNR STA Sign offEM/IR;N/A;Germany;https://www.linkedin.com/in/pankaj-baghmar-1a7bb1184
+Florian;Schmid;Testingenieur at Infineon Technologies Regensburg;N/A;Germany;https://www.linkedin.com/in/schmidflorianjohannes
+Joerg;Schuler;Package Concept Engineering at Infineon Technologies;N/A;Markt Schwaben;https://www.linkedin.com/in/joerg-schuler-b0417210
+Leonie;Bandemer;Teamassistentin bei Infineon Technologies;N/A;Moosinning;https://www.linkedin.com/in/leonie-bandemer-23a033277
+Josef;Maerz;Director System Marketing bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/josef-m%C3%A4rz-39092a199
+Kalyani;Jayaprakash;Test Development Engineer at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/kalyani-jayaprakash
+Julius;B.;Senior Manager | Global Logistics Procurement;N/A;Munich;https://www.linkedin.com/in/julius-baer
+Thorsten;Klose;Senior Principal Engineer Functional Verification Methodology bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/thorsten-klose-a14005159
+David Jody;Franco;Senior Project Manager at Infineon AG;N/A;Vaterstetten;https://www.linkedin.com/in/david-jody-franco-10215913
+Basel;Altroudi;Technician bei Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/basel-altroudi-767063293
+Sonam;Maiti;Staff Specialist at Infineon Technologies;N/A;Nuremberg;https://www.linkedin.com/in/dr-sonam-maiti-9035b7126
+Max;Krug;Student M.A. Business Psychology | Working Student at Infineon Technologies AG;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/max-krug-37a991200
+Masthan Reddy;Devalla;Senior Director Digital Functional Verification at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/masthandevalla
+Katherine;Gees;Masters in Digital Business: Summa Cum Laude | Digital Transformation & Strategy enthusiast | Sustainable business advocate;N/A;Munich;https://www.linkedin.com/in/katherine-gees-093141151
+Carolin;Kaschel;M. Sc. Automation Engineering @RWTH Aachen University || MBA Fellow @College des Ingenieurs || Junior Consultant @Infineon;N/A;Aachen;https://www.linkedin.com/in/carolin-kaschel-15b534201
+Udo;Sommer;Manager Regional Marketing bei Infineon Technologies AG;N/A;Germany;https://www.linkedin.com/in/udo-sommer-b56a59ab
+Wolfgang;Gaertner;Entwicklungsingenieur bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/wolfgang-g%C3%A4rtner-18900963
+Andreas;Rascher;Progress is like a train - either you enter in time or you're left behind!;N/A;Köfering;https://www.linkedin.com/in/andreas-rascher
+Bernd;Waschneck;Senior Director IC Design at Infineon;N/A;Ottobrunn;https://www.linkedin.com/in/dr-bernd-waschneck-4656a160
+Mohamed;G.;Failure Analysis Engineer at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/mohamed-g-63628025
+Christian;Musolff;Principal RFPA Design Engineer bei Infineon Technologies;N/A;Kulmbach;https://www.linkedin.com/in/christian-musolff-77907819b
+Seifeddine EL;ABED;Power conversion applications SW Architect;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/seifeddine-el-abed-87a56461
+Felix;Wolf;Senior Prozessingenieur bei Infineon Technologies;N/A;Wittichenau;https://www.linkedin.com/in/felix-wolf-b08677208
+Yuan;Weidinger;Senior Supply chain allocation manager | ex-Amazon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/yuan-weidinger
+Dan;Popescu;Lead Principal Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dan-popescu-961759a3
+Nian;Liu;Reliability Engineer bei Infineon Technologies;N/A;Unterhaching;https://www.linkedin.com/in/nian-liu-31759a137
+Hendwin;Perdana;Electrical Failure Analysis Engineer at Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/hendwin-perdana-743143a9
+Tommaso;Agnolazza;Big Data Engineer @ Data Reply;N/A;Munich;https://www.linkedin.com/in/tommaso-agnolazza-062268a2
+Melkamu Belete;PhD;Staff Reliability and Methodology Engineer;N/A;Munich;https://www.linkedin.com/in/melkamu-belete-phd-10602162
+Dhritiman;Banerjee;PhD IIT Dhanbad UL Product Certification & Benchmarking Infineon Technologies Ag Germany;N/A;Germany;https://www.linkedin.com/in/dr-dhritiman-banerjee-55857ba3
+Mathias;Erhard;All creative people want to do the unexpected (Hedy Lamarr);N/A;Munich;https://www.linkedin.com/in/mathias-erhard-956b22119
+Lena Schmidt;(Schmitz);Senior Project Manager Sales & Marketing Strategy at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/lena-schmitz
+Lorenzo;Bruno;Project Manager at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/lorenzo-bruno
+Alexander;Roch;Failure Analysis Engineer;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/alexander-roch-5a3953192
+Ayoub;Aoune;Talks about new technologies climate change and renewable energy.;N/A;Munich;https://www.linkedin.com/in/ayoub-aoune-4106416a
+Anton;Taenzer;Component Verification Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/anton-t%C3%A4nzer-0149b5214
+Raghad;Merie;Web Development Intern at Infineon | Software Engineering Student at UE;N/A;Munich;https://www.linkedin.com/in/raghad-merie-617434213
+Michael;Boche;Senior Ingenieur fuer Fehleranalyse;N/A;Munich;https://www.linkedin.com/in/michael-boche-6b4421147
+Tom;Schroeder;Staff Engineer Technology Development;N/A;Dresden;https://www.linkedin.com/in/dr-tom-schr%C3%B6der-53a7baab
+Pankaj;Jagtap;Specialist Package Design & Drafting;N/A;Regensburg;https://www.linkedin.com/in/pankaj-jagtap-040b78111
+Paul;Schwarzfischer;Process Development Engineer at Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/paul-schwarzfischer-002346195
+Juliane;Diessl;Ingenieurin fuer Prozessintegration;N/A;Regensburg;https://www.linkedin.com/in/juliane-diessl-9176831bb
+Fida;Saidani;Dr.-Ing. | Production Engineer | Yield Optimization | Product Lifecycle Management;N/A;Germany;https://www.linkedin.com/in/fidasaidani
+Stefan;Schmalzl;Lead Principal RF Systems Engineer - Radar Systems Architect at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/stefan-schmalzl-1079b0
+Reinhard von;Faltin;Corporate Communication | Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/reinhard-von-faltin-898bb872
+Swapnil;Pandey;Technology Expert at Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/swapnil-pandey-68671799
+Paul;Baumeister;Prozessingenieur bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/dr-paul-baumeister-6a8bb2275
+Peter;Sandvoss;Former purchaser now in sales - contributing to the electrification of the automotive world;N/A;Stuttgart;https://www.linkedin.com/in/peter-sandvoss-590a8486
+Michael;Baro;Head of Product Management | Power System ICs at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/michael-baro-93930177
+Dietmar;Stolz;Principal Application Engineer at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/dietmar-stolz-28ba3244
+Mahrokh;Zarepour;Senior Manager Regional Marketing;N/A;Munich;https://www.linkedin.com/in/mahrokh-zarepour-59691572
+Christina;Eberhard;Data Engineer @ Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/christina-eberhard-3753401b0
+Armin;Mueller;Head of M&A Valuation & Pension Asset Management bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/armin-m%C3%BCller-a30b5386
+Stefan;Schlosser;Corporate Financial Controller bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/stefan-schlosser-52511b1b2
+Joelle-Sophie;Vornhagen;M.Sc. Psychology @LMU | Intern Change Management & Inhouse Consulting @Infineon Technologies AG;N/A;Haßloch;https://www.linkedin.com/in/jo%C3%ABlle-sophie-vornhagen-920541201
+Imran;Wali;Senior Staff Engineer Functional Safety at Infineon Technologies;N/A;Germany;https://www.linkedin.com/in/imran-wali-01678718
+Fritzie Alegre;Lopez;Senior Manager Supply Chain Planning;N/A;Munich;https://www.linkedin.com/in/fritzie-alegre-lopez-7194398b
+Jona;Erwes;Dualer Student "Digitale Technologien";N/A;Warstein;https://www.linkedin.com/in/jona-erwes-818102262
+Nicole Wuensche CPA;CGMA;Senior Manager at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/nicole-wuensche-cpa-cgma-400a937
+Ghata Satish;Bhayani;Process Engineer PVD;N/A;Dresden;https://www.linkedin.com/in/gsbhayani
+Marc;Melchior;Vice President Projects at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/marcmelchior
+Viktor;Moschos;Senior Specialist Engineering Sample Production;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/viktor-moschos-3754a552
+Danilo;Ciancitto;Principal Application Eng. - Automotive Cybersecurity Expert at Infineon;N/A;Neubiberg;https://www.linkedin.com/in/danilo-ciancitto-487264b
+Philipp;Reupold;Senior Director Sales bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/philipp-reupold-8b24b018b
+Satish Kumar;Reddy;B2B Manager at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/satishkumarreddyd
+Jan;Ditter;Dr.-Ing. | Manager Ramp Up bei Infineon Technologies;N/A;Paderborn;https://www.linkedin.com/in/jan-ditter-867672163
+Amira;Ammar;Senior Manager - Strategic Marketing Infineon Technologies.;N/A;Germany;https://www.linkedin.com/in/ammar-amira
+Benno;Koeppl;System definition electric drives (automotive) at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/benno-koeppl-68606a142
+Daniel;Schalk;Werkstudent im Bereich Line Control bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/daniel-schalk-1004a7189
+Mirko;Jung;Senior Manager @ Infineon | CX Ambassador | Passion for Change & Transformation | Scrum Certified Product Owner #KPI #CustomerJourney #CustomerExperience #DataScience #Agile #StrategicMarketing #Change #Transformation;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/mirkojung
+Bianca;Boettge;Principal Engineer Packaging Concept at Infineon Technologies Dresden GmbH & Co. KG;N/A;Greater Dresden Area;https://www.linkedin.com/in/bianca-b%C3%B6ttge-2b6767124
+Stephan;Wegstein;Director Product Marketing Flash Memory Products bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/stephan-wegstein-bab08111
+Volker;Dastis;Sen. St. Application Engineer;N/A;Darmstadt;https://www.linkedin.com/in/volkerdastis
+Juliane;Werr;Marketing Communications Manager bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/juliane-werr
+Philipp;Gass;Quality @Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/philipp-ga%C3%9F-b85a43191
+Joerg;Goldstein;Senior Staff Engineer Engineering Data Management bei Infineon Technologies;N/A;Soest;https://www.linkedin.com/in/joerg-goldstein-232503289
+Heiner;Justen;Direktor at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/heinerjusten
+Philip;Zink;Application Engineer at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/philip-zink-65b17a166
+Fabian;Sieberling;Mixed Signal Design Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/fabian-sieberling
+Diogo;Varajao;Director System Architectures & Application Engineering @ Infineon Technologies || Ph.D. ECE Power Electronics || SM IEEE || Leadership & Management;N/A;Munich;https://www.linkedin.com/in/diogovarajao
+Anna;Hayward-Czyzewska;Product Marketing Manager Power Supply Solutions at Infineon Technologies, Passionate to drive the decarbonization;N/A;Unterföhring;https://www.linkedin.com/in/anna-hayward-czyzewska-293b85275
+Ye-Sol;Kim;Success is a journey not a destination;N/A;Essen;https://www.linkedin.com/in/ye-sol-kim-a70534199
+Berkay;Silsuepuer;Application Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/berkaysilsupur
+Sebastian;Huette;Lead Principal Engineer;N/A;Warstein;https://www.linkedin.com/in/shuette
+Micha;Ferrari;VP Rewards & Benefits at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/micha-ferrari
+Tobias;Simmet;Development Engineer bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/tobias-simmet-23a41ba2
+Marian;Groeger;Successfully and continuously grow as an expert in business development and product management for technologies enabling a sustainable future.;N/A;Oelde;https://www.linkedin.com/in/marian-gr%C3%B6ger-565b88b4
+Richard;Landenbach;Lead Principal System Architect at Infineon Technologies Semiconductor GmbH;N/A;Frankfurt Rhine-Main Metropolitan Area;https://www.linkedin.com/in/richard-landenbach-41b896256
+Steffen;Moehrer;Director Field Application Engineering @ Infineon Technologies;N/A;Stuttgart Region;https://www.linkedin.com/in/steffen-moehrer-6a641b86
+Susanne;Holzmueller;Layout;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/susanne-holzm%C3%BCller-94260011
+Niclas;Klawitter;Maschinenbau trifft Code: Die Zukunft der Technik gestalten.;N/A;Greater Dresden Area;https://www.linkedin.com/in/niclas-klawitter-919aaa196
+Mirek;Dietz;Senior Project Leader at Infineon;N/A;Greater Dresden Area;https://www.linkedin.com/in/miroslav-janousek
+Pia Christin;Hagen;Senior Specialist Marketing Communications bei Infineon;N/A;Warstein;https://www.linkedin.com/in/pia-christin-hagen-67a7a9237
+Ingrid;Kugler;Regional Application Manager Industrial Drives at Infineon AG;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/ingrid-kugler-45665a1
+Christopher;Schmal;Projektmanager bei Infineon Technologies;N/A;Paderborn;https://www.linkedin.com/in/christopher-schmal-188332182
+Maik;Luebbert;Local Procurement Infineon Technologies;N/A;Greater Bielefeld Area;https://www.linkedin.com/in/maik-l%C3%BCbbert-13194417b
+Stevan;Ilic;Senior Global Key Account Manager at Infineon Technologies;N/A;Frankfurt;https://www.linkedin.com/in/stevan-ilic-60853311
+Melanie;Butz;Global CLM;N/A;Marsberg;https://www.linkedin.com/in/melanie-butz-5768802
+Po-Yuan Shih;PhD;Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/shihpy
+Verena;Gnad;Industrial Engineer bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/verena-gnad-bb669a1bb
+Jonas;Vogelsang;Senior Specialist Value Flows - Infineon Technologies AG;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/jonas-vogelsang-a8b663199
+Iryna;P.;Senior Specialist Project Coordination/Project Manager bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/iryna-p-140903a2
+Uzair;Arif;Senior Component Verification Engineer for Automotive Embedded Power ICs at Infineon Technologies. Electrical Engineer (M.Sc.-Technical University Munich);N/A;Germany;https://www.linkedin.com/in/uzair-arif-80630231
+Mihai-Alexandru;Ionescu;Principal engineer Product Definition at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/mihai-alexandru-ionescu
+Josef;Murnauer;PHD Student at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/josef-murnauer-b7171a315
+Michael;Voelkl;Manager Einzelprozessengineering bei Infineon Technologies;N/A;Alteglofsheim;https://www.linkedin.com/in/michael-v%C3%B6lkl-351023302
+Susanne;Melzl;Prozessingenieur bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/susanne-melzl-7675b6306
+Robin;Schaefer;Senior Manager Process Engineering Inspection;N/A;Warstein;https://www.linkedin.com/in/robin-sch%C3%A4fer-36410a312
+Alex;Widhalm;--;N/A;Paderborn;https://www.linkedin.com/in/dr-alex-widhalm-957871317
+Divyesh;Shetty;Senior Specialist @ Infineon Technologies | Master's in Global Foresight & Technology Management;N/A;Ingolstadt;https://www.linkedin.com/in/divyesh-shetty-819972b1
+Sinem;Zengin;Management & Technology MSc. Student at TUM;N/A;Munich;https://www.linkedin.com/in/sinem-zengin-818940149
+Aaron;Jaykumar;M.Sc in Communications Engineering student at the Technical University of Munich | Working student at Infineon;N/A;Munich;https://www.linkedin.com/in/aaron-jaykumar
+Sourabh;Kulkarni;Seeking Full-Time opportunities || Thesis student at Infineon || Pursuing Masters at TUHH for Microelectronics || ex-Boschler || Embedded Developer || Hobby Artist;N/A;Hamburg, Germany;https://www.linkedin.com/in/sourabhkulkarni
+Muhammad Naeem Ur;Rehman;Working Student @ Infineon || MSc AI at FAU;N/A;Nuremberg;https://www.linkedin.com/in/muhammad-naeem-ur-rehman
+Anjana;Ramamoorthy;Senior Staff Engineer - Microcontrollers;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/anjana-ramamoorthy-20b28b117
+Anzhelika;Erokhina;Executive Assistant to Automotive Board;N/A;Munich;https://www.linkedin.com/in/anzhelika-erokhina-407022140
+Andreas;Faltermaier;Senior Staff Analyst IT Web Publishing;N/A;Rosenheim;https://www.linkedin.com/in/andreas-faltermaier-b6b37a124
+Marie;Endres;"I owe my success to having listened respectfully to the very best advice and then going away and doing the exact opposite." - G.K. Chesterton;N/A;Höhenkirchen;https://www.linkedin.com/in/marie-endres-493479132
+Sagar;Sahaa;Machine learning & Computer vision practitioner;N/A;Germany;https://www.linkedin.com/in/sagar-sahaa-047001111
+Timo;Lisk;Lead Principal Engineer at Infineon;N/A;Neubiberg;https://www.linkedin.com/in/lisk
+Sonja;Adlhoch;Global Service Owner Talent & Career at Infineon Technologies;N/A;Walderbach;https://www.linkedin.com/in/sonja-adlhoch-288561225
+shivaksh;sharma;Master student at TU Dresden | Former engineer at Spectral Design Test (Embedded memories layout);N/A;Dresden;https://www.linkedin.com/in/shivakshsharma2019
+Shuai;Jiang;Product Marketing | Product Management;N/A;Munich;https://www.linkedin.com/in/shuai-jiang314
+Geraldine;Tchegho;Manager Business Line Finance Controlling;N/A;Munich;https://www.linkedin.com/in/g%C3%A9raldine-tchegho
+Barbara Rebecca Yaa;Boahene;Senior Manager | GenAI & Knowledge Management;N/A;Munich;https://www.linkedin.com/in/barbara-rebecca-yaa-boahene-52490146
+Lars;Wemme;Senior Vice President ADAS Chassis & E/E Architecture @ Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/lars-wemme-a38204
+Ines-Dorothee;Esefeld;Head of Global Product Management;N/A;Munich;https://www.linkedin.com/in/inesweisbach
+Laura Calabrese (nee;Christen);Senior Communications Specialist at Infineon Technologies | Carl Duisberg Research Fellow at American Council on Germany;N/A;Munich;https://www.linkedin.com/in/laura-calabrese-n%C3%A9e-christen-52b664aa
+Anja;Kubessa;IT Contract & Vendor Management #WeareInfineonIT;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/anja-kubessa-5529b7b
+Constantin;Heyder;Infineon I MBA I RWTH Graduate;N/A;Munich;https://www.linkedin.com/in/constantin-heyder-a5b063178
+Nilhan Arda;Tezuysal;Working Student @Infineon | MSc. Student @TUM;N/A;Munich;https://www.linkedin.com/in/ardatez
+Christian;Stadtmueller;Leiter Arbeits- und Sozialrecht bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/christian-stadtm%C3%BCller-76bb5656
+Amit;Agrawal;Regional Marketing;N/A;Munich;https://www.linkedin.com/in/amit-agrawal-02ba4320b
+Hamda;Zarrouk;M.Sc. Student Automation and Robotics | Computation Information and Technology @ TUM Working Student MEMS RF Immunity @ Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/hamda-zarrouk-776017163
+Marlon;Weber;Software Engineer bei Infineon Technologies AG;N/A;Neubiberg;https://www.linkedin.com/in/marlon-weber-721a2915b
+Yanqin;Li;Product Management | Technical Marketing;N/A;Munich;https://www.linkedin.com/in/yanqin-li-62272131
+Juliana;Sanchez;IT Internal Communications Senior Specialist | Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/julianasanchezb
+Florian Seim (geb.;Renneke);Analog Design Automation Engineer - Infineon Technologies AG;N/A;Neubiberg;https://www.linkedin.com/in/florian-seim-geb-renneke-bb531a13b
+Bernd;Kleuser;--;N/A;Mintraching;https://www.linkedin.com/in/bernd-kleuser-1864bb147
+Erich;Lies;Supply Chain Manager;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/erich-lies-64042a176
+Muhammad;Hassan;Principal Engineer - AI & Parallel Compute Subsystems;N/A;Bavaria, Germany;https://www.linkedin.com/in/hassanmuha
+Ragnar;Fischer;Bachelor Student at Technical University Munich;N/A;Munich;https://www.linkedin.com/in/ragnar-fischer
+Pol Aguirre;Antonell;Engineering and Business Administration;N/A;Spain;https://www.linkedin.com/in/polaguirreantonell
+Boning;Li;Full-Stack Developer;N/A;Germany;https://www.linkedin.com/in/boning-li-1a53b01bb
+Liyana Shahira;Arshad;Senior Quality Manager;N/A;Munich;https://www.linkedin.com/in/liyana-shahira-arshad-17467591
+Simge;Gedik;Business Analyst;N/A;Munich;https://www.linkedin.com/in/simgegedik
+Markus;Schmitt;R&D Project Management in the semiconductor industry;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/markus-schmitt-a21189177
+Nicola;Zucchia;Graduate Student in Artificial Intelligence & Data Analytics - MS Data Science Student;N/A;Munich;https://www.linkedin.com/in/nicola-zucchia-303170238
+Akshay;Pandey;Data Engineer | Data Visualization | Business Intelligence | Tableau | Change Management | Data Analytics;N/A;Munich;https://www.linkedin.com/in/akshay-pandey-a275a353
+Matthias;Ernst;Application Engineer | Sensors | Embedded Systems | Microelectronics | Battery Systems;N/A;Ingolstadt;https://www.linkedin.com/in/matthias-ernst-80460714b
+Ping;Lu;MSCE Student @TUM Working student at Infineon;N/A;Germany;https://www.linkedin.com/in/ping-lu-94b560255
+Stanislaw;Krueger;Application Marketing Manager - Emerging Applications @ Infineon Technologies;N/A;Greater Dresden Area;https://www.linkedin.com/in/stanislaw-kr%C3%BCger-392187165
+Maximilian;Sirtl;Quality Manager at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dr-maximilian-sirtl-5b69101a1
+Mukund;Jadhav;Test Engineer at Infineon Technologies;N/A;Freising;https://www.linkedin.com/in/mukund-jadhav-20b18420
+Marlene;Pratschke;Internal Communications bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/marlene-pratschke-003701125
+Luis;Brandao;RF Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/luis-brandao-00362014b
+Vishwapriya;Gautam;Signal Processing Master's @ Technical University of Munich | Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/vishwapriyagautam
+Jonas;Ring;Manager & Experte fuer optimierte Systeme & Prozesse sowie Risikomanagement in Qualitaet & Entwicklung;N/A;Pielenhofen;https://www.linkedin.com/in/jonas-ring-875b7a8b
+Friederike;Haake;People & Leadership Development;N/A;Munich;https://www.linkedin.com/in/friederike-haake-1b1986216
+Junjie;Kong;IC Designer | Tea Sommelier | Community Builder | Marathoner;N/A;Germany;https://www.linkedin.com/in/junjie-kong
+Pascal;Seizinger;Produktingenieur;N/A;Unterhaching;https://www.linkedin.com/in/pascal-seizinger-835027254
+Pallavi;Gajmal;Customer Quality and Excellence Manager;N/A;Munich;https://www.linkedin.com/in/pallavi-gajmal-1450b6127
+Md Yasir;Umar;Product Definition Concept Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/yasirumar
+Denida;Blloshmi;TUM Mathematics graduate student;N/A;Munich;https://www.linkedin.com/in/denida-blloshmi-650606173
+Mallikarjuna;Nagappa;Senior Manager Functional Safety and Quality;N/A;Neubiberg;https://www.linkedin.com/in/mallikarjuna-nagappa-29217119
+Dat;Dang;Area Product Owner & Senior Software Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/datdangba5492
+Serdar;Gueler;Director of Finance;N/A;Neubiberg;https://www.linkedin.com/in/serdar-g%C3%BCler-6018761b3
+Martin;Mehrl;Preassembly Process Engineer at Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/martin-mehrl-734202171
+Mehmet Selim;Cetin;MSc Statistics and Data Science at LMU;N/A;Munich;https://www.linkedin.com/in/msc3506
+Alexander;Heinrich;Process Engineer: Copper Plating;N/A;Regensburg;https://www.linkedin.com/in/alexander-heinrich-a7414a21a
+Niklas;Carstens;Senior Embedded Software Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/niklas-carstens-648b26262
+Vatro;S.;Senior .NET Developer specializing in Azure Blazor ASP.NET and Refactoring;N/A;Croatia;https://www.linkedin.com/in/vatros
+Johannes;Schlipf;Reliability Engineer bei Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/johannesschlipf
+Marlene;Zander;Senior Manager | Automotive High Voltage;N/A;Dresden;https://www.linkedin.com/in/marlene-zander-a49152165
+Nazanin;Pousti;Master's student in Digital Business Modelling and Entrepreneurship;N/A;Karlsfeld;https://www.linkedin.com/in/nazanin-pousti-184b7820b
+Oliver;Emonds;In Ausbildung/Studium: TUM;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/oliver-emonds-0baa6a17a
+Osama;Ibrahim;SoC Physical Design Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/osama-ibrahim-7860b462
+Norbert;Janssen;Entwicklungsleiter "Smart Card Solutions" Infineon;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dr-norbert-janssen-7b377724
+Viktor;Vuletic;Student;N/A;Munich;https://www.linkedin.com/in/viktor-vuletic-259a14222
+Mgr. Ahmad Al-Zoubi;Ph.D.;Senior NVM Design Engineer;N/A;Taufkirchen;https://www.linkedin.com/in/mgr-ahmad-al-zoubi-ph-d-9b9a22bb
+Tobias;Kosmol;Silicon Carbide (SiC) Procurement Category Manager;N/A;Munich;https://www.linkedin.com/in/tobiaskosmol
+Prathmesh;Dudhe;Data Scientist & Engineer | Driving AI Innovation with Deep Learning Architecture | Enhancing Data Pipeline Performance by 50% | Skilled in MlFlow MySQL KNIME Tableau Ab Initio;N/A;Dresden;https://www.linkedin.com/in/pd-1508pr
+Melanie;Cordes-Oldenburg;HR Business Partner bei Infineon Technologies;N/A;Greater Bielefeld Area;https://www.linkedin.com/in/melanie-cordes-oldenburg-14432a182
+Niklas;Lauter;Working Student bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/niklas-lauter-0b62a6281
+Matthias;Zey;Ausbildungsleiter bei Infineon Technologies | Diplom-Sozialwirt;N/A;Lippetal;https://www.linkedin.com/in/matthias-zey-764308182
+Dominik;Lechner;Senior Analyst Organization Design & Inhouse Consulting | Work & Organizational Psychologist;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dominik-lechner-0a6a49177
+Adil;Hussain;Working Student at Infineon Technologies.;N/A;Dresden;https://www.linkedin.com/in/adil-hussain-b916121b1
+Baris Volkan;Yildirim;Senior Manager Product Marketing @ Infineon Technologies | MBA;N/A;Munich;https://www.linkedin.com/in/barisvy
+Tsvetan;Chavdarov;Senior Staff Engineer bei Infineon Technologies AOI Systems Development;N/A;Regensburg;https://www.linkedin.com/in/tsvetanchavdarov
+Alexander;Swinarew;Staff Engineer Simulation Technology @ Infineon Technologies | Equipment Material Flow and Production Simulation;N/A;Regensburg;https://www.linkedin.com/in/alexander-swinarew-934120124
+Tomas;Reiter;Concept Engineer at Infineon Technologies;N/A;Ottobrunn;https://www.linkedin.com/in/tomas-reiter-20b046203
+Stefan;Emmerich;Engineering Manager;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/stefanemmerich
+Uelkue;Okur;M.Sc. MMT at TUM - KPIT Technologies GmbH;N/A;Munich;https://www.linkedin.com/in/%C3%BClk%C3%BC-okur
+Daniel;Dietrich;Working Student at Infineon Technologies / Student TU Muenchen;N/A;Munich;https://www.linkedin.com/in/danieldietrichdiaz
+Carla;Patzanovsky;Software Engineer bei Infineon Technologies AG;N/A;Regensburg;https://www.linkedin.com/in/carla-patzanovsky-4982b730
+Silas;Woermann;Mannheim Master in Management | Infineon Technologies | Horvath | PwC;N/A;Munich;https://www.linkedin.com/in/silaswoermann
+Mohd Amaan;Jeelani;Interface Architect at Infineon Technologies;N/A;Unterhaching;https://www.linkedin.com/in/mohd-amaan-jeelani
+Matthias;Wegerer;Manager Mechatronic Design bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/matthias-wegerer
+Monika;Paal;Director Procurement at Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/monika-paal-b837bb14
+Abuthahir;Ibrahim;AEM Architect MS in Liverpool John Moore's University and avid Simpsons fan;N/A;Unterhaching;https://www.linkedin.com/in/abuthahir-ibrahim
+Florian;Weiland;Project Manager R&D @ Infineon Technologies;N/A;Soest;https://www.linkedin.com/in/florian-weiland
+Carola;Zollmann;Digital Marketing Communications @Infineon;N/A;Germany;https://www.linkedin.com/in/carola-zollmann
+Maike;Mueller;Head of Quality Management Power & Isolation bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dr-maike-mueller-a62b656
+Alejandro Jaimez;Garcia;Project Management in Software Tools Development at Infineon Technologies | M.Sc. in Business Management at TUM;N/A;Munich;https://www.linkedin.com/in/alejandro-jaimez-garcia-020633146
+Merlin;Gerhard;Marketing Concepts | Brand Campaigns & Strategy | Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/merlin-gerhard-0666401a3
+Samuele;Candido;Senior Engineer Digital Design and Functional Verification at Infineon Technologies;N/A;Berlin Metropolitan Area;https://www.linkedin.com/in/samuele-candido
+Konstantina;Karathanasopoulou;Research Associate at Harokopio University of Athens RDF Infineon Technologies MSc Digital Health and Analytics;N/A;Greece;https://www.linkedin.com/in/karathanasopoulou
+Xheni;Tuni;Cyber Security Specialist;N/A;Munich;https://www.linkedin.com/in/xheni-tuni-3a8a82211
+Daniela;Geiger;Director HR M&A;N/A;Munich;https://www.linkedin.com/in/daniela-geiger-3b362176
+Ludger;Verweyen;VP RF Communications bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/ludger-verweyen-934153163
+Gautam;chinagundi;Product Marketer || Microcontroller || Semiconductor || MBA;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/gautam-chinagundi
+Dimitrij;Potapov;Senior Specialist FM Infrastructure Project Management;N/A;Greater Dresden Area;https://www.linkedin.com/in/dimitrij-potapov-434a66197
+Jonas;Buergel;Senior Software Engineer at Infineon;N/A;Karlsruhe;https://www.linkedin.com/in/jonas-b%C3%BCrgel-481781214
+Ioannis Kyriakopoulos;PhD;Principal Engineer @ Infineon Technologies AG | R&D | Dependable Real-Time SW Concepts | Autonomous Vehicle Simulation & Validation;N/A;Munich;https://www.linkedin.com/in/ioannis-kyriakopoulos
+Anna;Zollner;Development Engineer | better every day;N/A;Regensburg;https://www.linkedin.com/in/anna-zollner
+Lara;Kremer;Application Management Industrial & Infrastructure bei Infineon Technologies;N/A;Arnsberg;https://www.linkedin.com/in/lara-kremer-431a6821b
+Julian;Treu;Every chip needs it's package to thrive!;N/A;Munich;https://www.linkedin.com/in/julian-treu-a3756ba7
+Subhajit;Guha;Semiconductor Technologist | Program Director | Driving innovation and development of low cost modular power semiconductor technology and power management ICs | Infineon;N/A;Munich;https://www.linkedin.com/in/dr-subhajit-guha-19ba102b
+Anthony;Sanders;Distinguished Engineer at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/anthony-sanders-a9404680
+Christina;Witt;Project Leader bei Infineon Technologies;N/A;Erlangen;https://www.linkedin.com/in/christina-witt-n%C3%BCrnberg-bayreuth-3a6a83270
+Mohammed Maaz Ali;Arshad;Masters student at Universitaet Paderborn | MSc. in Electrical Systems Engineering | Werkstudent at Infineon Technologies;N/A;Paderborn;https://www.linkedin.com/in/mohammed-maaz-ali-arshad-8a9059142
+Fabiola;Bermudez-Elsinger;Director Funding Project Manager bei Infineon Technologies;N/A;Unterhaching;https://www.linkedin.com/in/fabiola-bermudez-elsinger-145156163
+Marius;Kolb;Part of your life. Part of tomorrow.;N/A;Absberg;https://www.linkedin.com/in/marius-kolb-56125b211
+Daniel;Voit;Automation and Digitalization Expert | Driving Production Efficiency and Innovation;N/A;Regensburg;https://www.linkedin.com/in/daniel-voit-b7bb3a120
+Kristin;Dippe;Senior Specialist vocational training bei Infineon Technologies;N/A;Greater Dresden Area;https://www.linkedin.com/in/kristin-dippe-430ab7288
+Andreas;Ratzenboeck;Gewerkeingenieur bei Infineon;N/A;Regensburg;https://www.linkedin.com/in/andreas-ratzenb%C3%B6ck-9b583b220
+Andrea;Heinz;Specialist System and Concept Engineer bei Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/andrea-heinz-063509182
+Robin Das;Gupta;Physical Design Engineer bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/robin-das-gupta-0922771
+Alexander;Hirler;Semiconductor Reliability Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/alexander-hirler
+Ajla;Glusac;In Ausbildung/Studium: Hochschule Muenchen - Wirtschaftsingenieurwesen (MEng);N/A;Munich;https://www.linkedin.com/in/ajla-glu%C5%A1ac-52a784201
+Markus;Nicklaser;Specialist MES bei Infineon Technologies;N/A;Regensburg;https://www.linkedin.com/in/markus-nicklaser-359a07204
+Madeline;L.;B. Eng. Wirtschaftsingenieurwesen;N/A;Geseke;https://www.linkedin.com/in/madeline-l-2118961b7
+Dirk;Hoeffner;Senior Staff Engineer Automotive at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dirk-hoeffner-1403a6a
+Nataliia;Knets;Product Marketing Manager at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/nataliiaknets
+Florian;Baldauf;Digital Design Engineer bei Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/florian-baldauf-b6a439124
+Natalie;Segercrantz;Development Engineer for Power Devices pa Infineon Technologies;N/A;Bavaria, Germany;https://www.linkedin.com/in/natalie-segercrantz-05b4847b
+Christian;Hertzog;Senior Manager Layout and Design Technology;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/christian-hertzog
+Armyanda;Wongso;Sales Operations | Controlling | Process Improvement;N/A;Germany;https://www.linkedin.com/in/armyanda-wongso-87b6883a
+Mika;Ballauf;B.Sc Chemie;N/A;Regensburg;https://www.linkedin.com/in/mika-ballauf-059182249
+Bernd;Krah;Principal Engineer Digital Design and Test bei Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/bernd-krah-57b63266
+Marielle;Effenberger;Talent Development @Infineon Technologies AG || Systemische Organisationsberaterin || Systemischer Business Coach;N/A;Paderborn;https://www.linkedin.com/in/marielle-effenberger-5a36a2149
+Aishwarya;Lakshminarayanan;Field application engineer: Power Electronics;N/A;Frankfurt;https://www.linkedin.com/in/aishwaryalakshminarayanan
+Thomas;Schneid;Senior Director Software Partnership & Ecosystem Management at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/thomasschneid
+Marco;Gomes;Senior Director Supply Chain Management (Automotive MOSFETs) at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/marco-gomes-84479310
+Thomas;Harms;Senior Director EDA Alliance Management at Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/thomasharms
+Nicolas;Mitsch;Staff Specialist BIM;N/A;Dresden;https://www.linkedin.com/in/nicolas-mitsch
+Nikhil;Gupta;Software Technical Project manager at Infineon Technologies;N/A;Nuremberg;https://www.linkedin.com/in/nikhil-gupta-ba575721
+Alexey;Lebedev;Product Manager at Infineon Technologies;N/A;Neubiberg;https://www.linkedin.com/in/alexey-lebedev-49348134
+Aleksandr;Baklanov;Engineer at Infineon Technologies AG;N/A;Munich;https://www.linkedin.com/in/aleksandr-baklanov-66351487
+Thomas;Baumann;Lead Principal Engineer System on Chip (SoC) Architecture @ Infineon Technologies;N/A;Greater Munich Metropolitan Area;https://www.linkedin.com/in/dr-thomas-baumann-a6451863
+Bianka;Balderson;Senior Director Production Control & Operation bei Infineon Technologies;N/A;Dresden;https://www.linkedin.com/in/bianka-balderson-8230a413
+Claudia Encalada;Razuri;Category Development | Revenue Management | Marketing;N/A;Munich;https://www.linkedin.com/in/claudiaencaladarazuri
+Linus;Pinnau;Student TUM | Working Student Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/linus-pinnau
+Dominik;Konrad;Technical Writer at Emposo;N/A;Amberg;https://www.linkedin.com/in/dominik-konrad-97b538244
+Christian;Hoppe;Business Development Controller at Infineon Technologies;N/A;Warstein;https://www.linkedin.com/in/christian-hoppe-8b28a0118
+Jens;Hense;Head of Disposition and Supplier Management bei Infineon Technologies Bipolar GmbH & Co.KG;N/A;Meschede;https://www.linkedin.com/in/jens-hense-76099926b
+Lorenz;Weiland;Radar Algorithm Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/lorenz-weiland-6093911b5
+Ankeeth Sanjeev;Kumar;Staff Engineer at Infineon Technologies;N/A;Munich;https://www.linkedin.com/in/ankeeth-sanjeev-kumar-02a21bb1
+Julia;Mueller;Senior Project Leader Automation bei Infineon Technologies Dresden;N/A;Greater Dresden Area;https://www.linkedin.com/in/julia-m%C3%BCller-0a8663237
